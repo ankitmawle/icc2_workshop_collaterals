@@ -1,0 +1,76 @@
+[icc2-lic Sat Dec 27 22:08:36 2025] Command 'report_timing' requires licenses
+[icc2-lic Sat Dec 27 22:08:36 2025] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Sat Dec 27 22:08:36 2025] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Dec 27 22:08:36 2025] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Dec 27 22:08:36 2025] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[icc2-lic Sat Dec 27 22:08:36 2025] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Sat Dec 27 22:08:36 2025] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Sat Dec 27 22:08:36 2025] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Sat Dec 27 22:08:36 2025] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sat Dec 27 22:08:36 2025] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sat Dec 27 22:08:36 2025] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Dec 27 22:08:36 2025] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Dec 27 22:08:36 2025] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[icc2-lic Sat Dec 27 22:08:36 2025] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Sat Dec 27 22:08:36 2025] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Sat Dec 27 22:08:36 2025] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Sat Dec 27 22:08:36 2025] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sat Dec 27 22:08:36 2025] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sat Dec 27 22:08:36 2025] Check-out of alternate set of keys directly with queueing was successful
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -report_by design
+Design : raven_wrapper
+Version: U-2022.12-SP3
+Date   : Sat Dec 27 22:08:36 2025
+****************************************
+
+  Startpoint: pll_clk (input port clocked by pll_clk)
+  Endpoint: _20959_ (rising edge-triggered flip-flop clocked by ext_clk)
+  Mode: func1
+  Corner: estimated_corner
+  Scenario: func1::estimated_corner
+  Path Group: **in2reg_default**
+  Path Type: max
+
+  Point                                            Incr      Path       Delta Incr     Analysis
+  ----------------------------------------------------------------------------------------------------
+  clock pll_clk (fall edge)                        5.00      5.00
+  clock network delay (ideal)                      0.00      5.00
+
+  pll_clk (in)                                     0.00      5.00 f      0.00
+  pll_clk_buf/DI (PADINC)                          3.11 e    8.11 f ~  -25.13
+  _20104_/Z (MUX2_X1)                              0.17 e    8.28 f    -1259.49      Size: None
+  _20144_/ZN (NAND2_X1)                            0.13      8.42 r      0.12        Size: None
+  _20145_/ZN (OAI21_X1)                            0.04 e    8.46 f     -0.45        Size: OAI21_X4
+  CDIBUF_6_f_60/Z (CLKBUF_X2)                      0.09 e    8.55 f     -0.18        Size: BUF_X8
+  ZINV_32_inst_29808/ZN (INV_X4)                   0.02 e    8.57 r     -0.02        Size: INV_X8
+  ZINV_23_inst_29807/ZN (INV_X16)                  0.02      8.59 f      0.00        Size: None
+  _20852_/ZN (NAND2_X4)                            0.02      8.61 r     -0.00        Size: None
+  ZBUF_28_inst_29746/Z (BUF_X16)                   0.02      8.63 r      0.00        Size: None
+  _20854_/ZN (NAND3_X2)                            0.02 e    8.66 f     -0.00        Size: NAND3_X4
+  _20855_/ZN (AND2_X4)                             0.04      8.69 f      0.00        Size: None
+  ZINV_282_inst_29993/ZN (INV_X16)                 0.02      8.71 r      0.00        Size: None
+  ZINV_221_inst_29992/ZN (INV_X16)                 0.01      8.72 f      0.00        Size: None
+  ZBUF_108_inst_29991/Z (BUF_X32)                  0.03      8.75 f      0.00        Size: None
+  ZINV_62_inst_29990/ZN (INV_X16)                  0.02      8.77 r      0.00        Size: None
+  ZINV_22_inst_29989/ZN (INV_X32)                  0.01      8.78 f      0.00        Size: None
+  _20959_/D (DFF_X1)                               0.00      8.78 f      0.00        Buff: Short net
+  data arrival time                                          8.78      -1285.14      Delta arrival
+
+  clock ext_clk (rise edge)                       10.00     10.00
+  clock network delay (ideal)                      0.00     10.00
+  _20959_/CK (DFF_X1)                              0.00     10.00 r      0.00        Buff: 73 INV_X2 added
+  library setup time                              -0.04      9.96
+  data required time                                         9.96
+  ----------------------------------------------------------------------------------------------------
+  data required time                                         9.96
+  data arrival time                                         -8.78
+  ----------------------------------------------------------------------------------------------------
+  slack (MET)                                                1.18
+
+
+1

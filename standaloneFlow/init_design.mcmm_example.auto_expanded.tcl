@@ -36,7 +36,7 @@ puts "RM-info: Running script [info script]\n"
 ########################################
 ## Scenario constraints; expand the section as needed
 set scenario1 				"func1" ;# name of scenario1
-set scenario_constraints($scenario1)    "/home/kunal/workshop/icc2_workshop_collaterals/raven_wrapper.sdc" ;# for all scenario1 specific constraints
+set scenario_constraints($scenario1)    "/home/jkushwaha/ankit/raven/icc2_workshop_collaterals/raven_wrapper.sdc" ;# for all scenario1 specific constraints
 
 #set scenario2 				"func2" ;# name of scenario2
 #set scenario_constraints($scenario2)    "/home/kunal/design/picosoc/rtl/picorv32.sdc" ;# for all scenario2 specific constraints

@@ -1,0 +1,26 @@
+****************************************
+Report : report_utilization
+Design : raven_wrapper
+Version: U-2022.12-SP3
+Date   : Sun Dec 28 00:48:53 2025
+****************************************
+Utilization Ratio:			0.0044
+Utilization options:
+ - Area calculation based on:		site_row of block raven_wrapper/init_dp
+ - Categories of objects excluded:	hard_macros macro_keepouts soft_macros io_cells hard_blockages 
+Total Area:				13708071.1320
+Total Capacity Area:			13587928.5080
+Total Area of cells:			59581.3400
+Area of excluded objects:
+ - hard_macros         :		49265.0620
+ - macro_keepouts      :		27648.0400
+ - soft_macros         :		0.0000
+ - io_cells            :		1215000.0000
+ - hard_blockages      :		197953.0300
+Total Area of excluded objects:		1489866.1320
+Ratio of excluded objects:		0.1087
+
+Utilization of site-rows with:
+ - Site 'unit':				0.0044
+
+0.0044

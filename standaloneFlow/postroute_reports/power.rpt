@@ -1,0 +1,97 @@
+[icc2-lic Sun Dec 28 00:48:29 2025] Command 'report_power' requires licenses
+[icc2-lic Sun Dec 28 00:48:29 2025] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Sun Dec 28 00:48:29 2025] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sun Dec 28 00:48:29 2025] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sun Dec 28 00:48:29 2025] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[icc2-lic Sun Dec 28 00:48:29 2025] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Sun Dec 28 00:48:29 2025] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Sun Dec 28 00:48:29 2025] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Sun Dec 28 00:48:29 2025] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sun Dec 28 00:48:29 2025] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sun Dec 28 00:48:29 2025] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sun Dec 28 00:48:29 2025] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sun Dec 28 00:48:29 2025] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[icc2-lic Sun Dec 28 00:48:29 2025] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Sun Dec 28 00:48:29 2025] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Sun Dec 28 00:48:29 2025] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Sun Dec 28 00:48:29 2025] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sun Dec 28 00:48:29 2025] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sun Dec 28 00:48:29 2025] Check-out of alternate set of keys directly with queueing was successful
+****************************************
+Report : power
+        -significant_digits 2
+Design : raven_wrapper
+Version: U-2022.12-SP3
+Date   : Sun Dec 28 00:48:29 2025
+****************************************
+Information: Activity propagation will be performed for scenario func1::estimated_corner.
+Infomation: Fast mode activity propagation power.rtl_activity_annotation setup is ignored. Always use accurate mode.
+Information: Running switching activity propagation with 8 threads!
+
+ **** Information : No. of simulation cycles = 7 ****
+Mode: func1
+Corner: estimated_corner
+Scenario: func1::estimated_corner
+Voltage: 1.10
+Temperature: 25.00
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1fF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1nW
+Leakage Power Unit   : 1nW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VDD (power) probability 1.00 (default)
+VSS (ground) probability 1.00 (default)
+Warning: Power table extrapolation (extrapolation mode) for port ZN on cell ctmTdsLR_2_5073 for parameter Cout. Lowest table value = 0.000366, highest table value = 0.024605, value = 0.026991 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port ZN on cell ctmTdsLR_1_4448 for parameter Cout. Lowest table value = 0.000366, highest table value = 0.027618, value = 0.032516 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port ZN on cell _19938_ for parameter Cout. Lowest table value = 0.000366, highest table value = 0.014496, value = 0.024627 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port ZN on cell _19969_ for parameter Tinp. Lowest table value = 0.001174, highest table value = 0.198535, value = 0.243988 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port ZN on cell _19985_ for parameter Cout. Lowest table value = 0.000366, highest table value = 0.014496, value = 0.021832 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port ZN on cell _20014_ for parameter Tinp. Lowest table value = 0.001174, highest table value = 0.198535, value = 0.205860 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port ZN on cell _20028_ for parameter Cout. Lowest table value = 0.000366, highest table value = 0.026054, value = 0.031386 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port ZN on cell _20028_ for parameter Tinp. Lowest table value = 0.001174, highest table value = 0.198535, value = 0.209446 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port ZN on cell _20032_ for parameter Tinp. Lowest table value = 0.001174, highest table value = 0.198535, value = 0.205746 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port ZN on cell _20134_ for parameter Cout. Lowest table value = 0.000366, highest table value = 0.026054, value = 0.031718 (POW-046)
+Note - message 'POW-046' limit (10) exceeded. Remainder will be suppressed.
+Warning: Fall toggles on pin _20905_/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin _20906_/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin _20907_/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin _20908_/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin _20909_/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin _20910_/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin _20911_/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin _20912_/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin _20913_/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin _20914_/QN are impossible given input states; converted to rise toggles. (POW-069)
+Note - message 'POW-069' limit (10) exceeded. Remainder will be suppressed.
+
+  Cell Internal Power    = 2.68e+06 nW ( 64.9%)
+  Net Switching Power    = 1.45e+06 nW ( 35.1%)
+Total Dynamic Power      = 4.12e+06 nW (100.0%)
+
+Cell Leakage Power       = 1.76e+06 nW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+      i  -  Includes clock pin internal power
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                    4.02e+03               9.88e+03               3.74e+01               1.39e+04    (  0.2%)         
+memory                    2.01e+05               1.83e+03               1.71e+04               2.20e+05    (  3.7%)         
+black_box                 0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+clock_network             2.41e+06               1.14e+06               1.81e+04               3.57e+06    ( 60.7%)        i
+register                  6.04e+03               1.10e+04               2.17e+05               2.34e+05    (  4.0%)         
+sequential                0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+combinational             5.22e+04               2.88e+05               1.50e+06               1.84e+06    ( 31.4%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                     2.68e+06 nW            1.45e+06 nW            1.76e+06 nW            5.88e+06 nW
+1

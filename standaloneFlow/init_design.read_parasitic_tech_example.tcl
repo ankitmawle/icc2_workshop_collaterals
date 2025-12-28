@@ -17,7 +17,7 @@ puts "RM-info: Running script [info script]\n"
 ########################################
 ## Parasitic tech files for read_parasitic_tech command; expand the section as needed
 set parasitic1				"temp1" ;# name of parasitic tech model 1
-set tluplus_file($parasitic1)           "/home/kunal/workshop/icc2_workshop_collaterals/sample_45nm.tluplus" ;# TLU+ files to read for parasitic 1
+set tluplus_file($parasitic1)           "/home/jkushwaha/ankit/raven/icc2_workshop_collaterals/sample_45nm.tluplus" ;# TLU+ files to read for parasitic 1
 set layer_map_file($parasitic1)         "" ;# layer mapping file between ITF and tech for parasitic 1
 
 #set parasitic2				"temp2" ;# name of parasitic tech model 2

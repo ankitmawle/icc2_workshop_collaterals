@@ -1,0 +1,388 @@
+[icc2-lic Sun Dec 28 00:48:29 2025] Command 'report_timing' requires licenses
+[icc2-lic Sun Dec 28 00:48:29 2025] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Sun Dec 28 00:48:29 2025] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sun Dec 28 00:48:29 2025] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sun Dec 28 00:48:29 2025] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[icc2-lic Sun Dec 28 00:48:29 2025] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Sun Dec 28 00:48:29 2025] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Sun Dec 28 00:48:29 2025] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Sun Dec 28 00:48:29 2025] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sun Dec 28 00:48:29 2025] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sun Dec 28 00:48:29 2025] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sun Dec 28 00:48:29 2025] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sun Dec 28 00:48:29 2025] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[icc2-lic Sun Dec 28 00:48:29 2025] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Sun Dec 28 00:48:29 2025] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Sun Dec 28 00:48:29 2025] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Sun Dec 28 00:48:29 2025] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sun Dec 28 00:48:29 2025] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sun Dec 28 00:48:29 2025] Check-out of alternate set of keys directly with queueing was successful
+Warning: Scenario func1::estimated_corner is not configured for hold analysis: skipping. (UIC-058)
+****************************************
+Report : timing
+        -path_type full
+        -delay_type min
+        -max_paths 10
+        -report_by design
+Design : raven_wrapper
+Version: U-2022.12-SP3
+Date   : Sun Dec 28 00:48:29 2025
+****************************************
+
+  Startpoint: _21003_ (rising edge-triggered flip-flop clocked by pll_clk)
+  Endpoint: _20144_ (falling clock gating-check end-point clocked by ext_clk)
+  Mode: func1
+  Corner: func1
+  Scenario: func1
+  Path Group: ext_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock pll_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 5.27      5.27
+
+  _21003_/CK (DFF_X1)                              0.00      5.27 r
+  _21003_/Q (DFF_X1)                               0.10      5.38 r
+  ZBUF_2_inst_62624/Z (CLKBUF_X2)                  0.07      5.45 r
+  copt_gre_mt_inst_78740/Z (CLKBUF_X2)             0.14      5.58 r
+  ZBUF_397_inst_58206/Z (CLKBUF_X3)                0.19      5.77 r
+  ZINV_77_inst_36847/ZN (INV_X2)                   0.17      5.94 f
+  _20143_/ZN (NOR2_X1)                             0.07      6.01 r
+  ZBUF_2_inst_51882/Z (CLKBUF_X2)                  0.07      6.08 r
+  HFSBUF_17_1778/Z (CLKBUF_X3)                     0.15      6.23 r
+  _20144_/A2 (NAND2_X1)                            0.13      6.36 r
+  data arrival time                                          6.36
+
+  clock ext_clk (fall edge)                        5.00      5.00
+  clock network delay (propagated)                 4.40      9.40
+  _20144_/A1 (NAND2_X1)                            0.00      9.40 f
+  library hold time                                0.00      9.40
+  data required time                                         9.40
+  ------------------------------------------------------------------------
+  data required time                                         9.40
+  data arrival time                                         -6.36
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -3.04
+
+
+
+  Startpoint: _21003_ (rising edge-triggered flip-flop clocked by pll_clk)
+  Endpoint: _20137_ (falling clock gating-check end-point clocked by pll_clk)
+  Mode: func1
+  Corner: func1
+  Scenario: func1
+  Path Group: pll_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock pll_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 5.27      5.27
+
+  _21003_/CK (DFF_X1)                              0.00      5.27 r
+  _21003_/Q (DFF_X1)                               0.10      5.38 r
+  ZBUF_2_inst_62624/Z (CLKBUF_X2)                  0.07      5.45 r
+  copt_gre_mt_inst_78740/Z (CLKBUF_X2)             0.14      5.58 r
+  ZBUF_397_inst_58206/Z (CLKBUF_X3)                0.19      5.77 r
+  ZINV_77_inst_36847/ZN (INV_X2)                   0.17      5.94 f
+  _20136_/ZN (NOR2_X1)                             0.12      6.06 r
+  ZBUF_2_inst_65019/Z (CLKBUF_X1)                  0.08      6.13 r
+  _20137_/A1 (NAND2_X1)                            0.00      6.14 r
+  data arrival time                                          6.14
+
+  clock pll_clk (fall edge)                        5.00      5.00
+  clock network delay (propagated)                 4.07      9.07
+  _20137_/A2 (NAND2_X1)                            0.00      9.07 f
+  library hold time                                0.00      9.07
+  data required time                                         9.07
+  ------------------------------------------------------------------------
+  data required time                                         9.07
+  data arrival time                                         -6.14
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -2.94
+
+
+
+  Startpoint: _21003_ (rising edge-triggered flip-flop clocked by pll_clk)
+  Endpoint: _20141_ (falling clock gating-check end-point clocked by pll_clk)
+  Mode: func1
+  Corner: func1
+  Scenario: func1
+  Path Group: pll_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock pll_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 5.27      5.27
+
+  _21003_/CK (DFF_X1)                              0.00      5.27 r
+  _21003_/Q (DFF_X1)                               0.10      5.38 r
+  ZBUF_2_inst_62624/Z (CLKBUF_X2)                  0.07      5.45 r
+  copt_gre_mt_inst_78740/Z (CLKBUF_X2)             0.14      5.58 r
+  ZBUF_397_inst_58206/Z (CLKBUF_X3)                0.19      5.77 r
+  HFSBUF_468_32227/Z (CLKBUF_X2)                   0.20      5.97 r
+  _20140_/ZN (NOR2_X1)                             0.06      6.04 f
+  ZBUF_2_inst_64990/Z (CLKBUF_X1)                  0.11      6.14 f
+  _20141_/A1 (NAND2_X4)                            0.01      6.16 f
+  data arrival time                                          6.16
+
+  clock pll_clk (fall edge)                        5.00      5.00
+  clock network delay (propagated)                 4.08      9.08
+  _20141_/A2 (NAND2_X4)                            0.00      9.08 f
+  library hold time                                0.00      9.08
+  data required time                                         9.08
+  ------------------------------------------------------------------------
+  data required time                                         9.08
+  data arrival time                                         -6.16
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -2.92
+
+
+
+  Startpoint: ext_clk (input port clocked by ext_clk)
+  Endpoint: _20959_ (rising edge-triggered flip-flop clocked by ext_clk)
+  Mode: func1
+  Corner: func1
+  Scenario: func1
+  Path Group: **in2reg_default**
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock ext_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 0.00      0.00
+
+  ext_clk (in)                                     0.00      0.00 f
+  ext_clk_buf/DI (PADINC)                          3.06      3.06 f ~
+  ctosc_drc_inst_64132/Z (CLKBUF_X1)               0.72      3.77 f
+  ctosc_gls_inst_64275/Z (BUF_X8)                  0.07      3.84 f
+  ZCTSBUF_20_63936/Z (BUF_X16)                     0.07      3.91 f
+  _20104_/Z (MUX2_X2)                              0.11      4.02 f
+  ctosc_gls_inst_64227/Z (BUF_X8)                  0.03      4.05 f
+  ZCTSBUF_162082_63880/Z (BUF_X16)                 0.04      4.09 f
+  ZCTSBUF_140496_63860/Z (BUF_X4)                  0.14      4.23 f
+  _20104__Z_bip63713/Z (CLKBUF_X3)                 0.14      4.37 f
+  _20144_/ZN (NAND2_X1)                            0.12      4.49 r
+  _20145_/ZN (OAI21_X1)                            0.07      4.56 f
+  ZCTSBUF_355_63951/Z (BUF_X16)                    0.04      4.60 f
+  _20145__ZN_bdp63712/Z (CLKBUF_X1)                0.06      4.66 f
+  CDIBUF_6_f_30875/Z (CLKBUF_X1)                   0.04      4.70 f
+  CDIBUF_6_f_60/Z (CLKBUF_X2)                      0.07      4.77 f
+  _20852_/ZN (NAND2_X1)                            0.06      4.83 r
+  _20853_/ZN (OAI21_X1)                            0.02      4.85 f
+  _20855_/ZN (AND2_X1)                             0.04      4.89 f
+  ZBUF_2_inst_60254/Z (CLKBUF_X3)                  0.06      4.95 f
+  _20959_/D (DFF_X1)                               0.03      4.98 f
+  data arrival time                                          4.98
+
+  clock ext_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 5.61      5.61
+  _20959_/CK (DFF_X1)                              0.00      5.61 r
+  library hold time                                0.02      5.62
+  data required time                                         5.62
+  ------------------------------------------------------------------------
+  data required time                                         5.62
+  data arrival time                                         -4.98
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.65
+
+
+
+  Startpoint: _40881_ (rising edge-triggered flip-flop clocked by pll_clk)
+  Endpoint: _40888_ (rising edge-triggered flip-flop clocked by ext_clk)
+  Mode: func1
+  Corner: func1
+  Scenario: func1
+  Path Group: ext_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock pll_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 5.27      5.27
+
+  _40881_/CK (DFF_X1)                              0.00      5.27 r
+  _40881_/Q (DFF_X1)                               0.13      5.40 f
+  _40888_/D (DFF_X1)                               0.07      5.47 f
+  data arrival time                                          5.47
+
+  clock ext_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 5.59      5.59
+  _40888_/CK (DFF_X1)                              0.00      5.59 r
+  library hold time                                0.06      5.65
+  data required time                                         5.65
+  ------------------------------------------------------------------------
+  data required time                                         5.65
+  data arrival time                                         -5.47
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.18
+
+
+
+  Startpoint: _34218_ (rising edge-triggered flip-flop clocked by pll_clk)
+  Endpoint: _34218_ (rising edge-triggered flip-flop clocked by ext_clk)
+  Mode: func1
+  Corner: func1
+  Scenario: func1
+  Path Group: ext_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock pll_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 5.24      5.24
+
+  _34218_/CK (DFF_X1)                              0.00      5.24 r
+  _34218_/QN (DFF_X1)                              0.11      5.35 f
+  _29479_/Z (XOR2_X1)                              0.07      5.43 r
+  _29480_/ZN (NOR2_X1)                             0.04      5.46 f
+  _34218_/D (DFF_X1)                               0.01      5.48 f
+  data arrival time                                          5.48
+
+  clock ext_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 5.59      5.59
+  _34218_/CK (DFF_X1)                              0.00      5.59 r
+  library hold time                                0.03      5.62
+  data required time                                         5.62
+  ------------------------------------------------------------------------
+  data required time                                         5.62
+  data arrival time                                         -5.48
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.14
+
+
+
+  Startpoint: _38586_ (rising edge-triggered flip-flop clocked by pll_clk)
+  Endpoint: _38591_ (rising edge-triggered flip-flop clocked by ext_clk)
+  Mode: func1
+  Corner: func1
+  Scenario: func1
+  Path Group: ext_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock pll_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 5.22      5.22
+
+  _38586_/CK (DFF_X2)                              0.00      5.22 r
+  _38586_/Q (DFF_X2)                               0.13      5.35 f
+  copt_h_inst_74248/Z (CLKBUF_X1)                  0.13      5.47 f
+  _38591_/D (DFF_X1)                               0.01      5.48 f
+  data arrival time                                          5.48
+
+  clock ext_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 5.61      5.61
+  _38591_/CK (DFF_X1)                              0.00      5.61 r
+  library hold time                                0.01      5.62
+  data required time                                         5.62
+  ------------------------------------------------------------------------
+  data required time                                         5.62
+  data arrival time                                         -5.48
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.14
+
+
+
+  Startpoint: _40880_ (rising edge-triggered flip-flop clocked by pll_clk)
+  Endpoint: _40887_ (rising edge-triggered flip-flop clocked by ext_clk)
+  Mode: func1
+  Corner: func1
+  Scenario: func1
+  Path Group: ext_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock pll_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 5.36      5.36
+
+  _40880_/CK (DFF_X1)                              0.00      5.36 r
+  _40880_/Q (DFF_X1)                               0.13      5.49 f
+  gre_a_BUF_94_inst_78353/Z (BUF_X32)              0.06      5.55 f
+  _40887_/D (DFF_X1)                               0.01      5.56 f
+  data arrival time                                          5.56
+
+  clock ext_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 5.69      5.69
+  _40887_/CK (DFF_X1)                              0.00      5.69 r
+  library hold time                                0.01      5.70
+  data required time                                         5.70
+  ------------------------------------------------------------------------
+  data required time                                         5.70
+  data arrival time                                         -5.56
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.14
+
+
+
+  Startpoint: _40401_ (rising edge-triggered flip-flop clocked by pll_clk)
+  Endpoint: _40874_ (rising edge-triggered flip-flop clocked by ext_clk)
+  Mode: func1
+  Corner: func1
+  Scenario: func1
+  Path Group: ext_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock pll_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 5.19      5.19
+
+  _40401_/CK (DFF_X1)                              0.00      5.19 r
+  _40401_/Q (DFF_X1)                               0.15      5.34 f
+  ctmTdsLR_2_73392/ZN (AND4_X1)                    0.09      5.43 f
+  ctmTdsLR_1_73391/ZN (INV_X1)                     0.02      5.45 r
+  _40597_/ZN (AOI21_X1)                            0.03      5.48 f
+  ZBUF_2_inst_53398/Z (CLKBUF_X2)                  0.13      5.61 f
+  _40874_/D (DFF_X1)                               0.08      5.69 f
+  data arrival time                                          5.69
+
+  clock ext_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 5.71      5.71
+  _40874_/CK (DFF_X1)                              0.00      5.71 r
+  library hold time                                0.11      5.82
+  data required time                                         5.82
+  ------------------------------------------------------------------------
+  data required time                                         5.82
+  data arrival time                                         -5.69
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.13
+
+
+
+  Startpoint: _33481_ (rising edge-triggered flip-flop clocked by pll_clk)
+  Endpoint: _33481_ (rising edge-triggered flip-flop clocked by ext_clk)
+  Mode: func1
+  Corner: func1
+  Scenario: func1
+  Path Group: ext_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock pll_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 5.36      5.36
+
+  _33481_/CK (DFF_X1)                              0.00      5.36 r
+  _33481_/Q (DFF_X1)                               0.14      5.50 f
+  _21960_/ZN (NOR2_X1)                             0.06      5.55 r
+  _21961_/ZN (AOI21_X1)                            0.04      5.60 f
+  _33481_/D (DFF_X1)                               0.01      5.61 f
+  data arrival time                                          5.61
+
+  clock ext_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 5.71      5.71
+  _33481_/CK (DFF_X1)                              0.00      5.71 r
+  library hold time                                0.03      5.74
+  data required time                                         5.74
+  ------------------------------------------------------------------------
+  data required time                                         5.74
+  data arrival time                                         -5.61
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.13
+
+
+1

@@ -1,0 +1,376 @@
+ 
+                              IC Compiler II (TM)
+
+                Version U-2022.12-SP3 for linux64 - Apr 18, 2023
+  This release has significant feature enhancements. Please review the Release
+                       Notes associated with this release.
+
+                    Copyright (c) 1988 - 2023 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Loading user preference file /home/jkushwaha/.synopsys_icc2_gui/preferences.tcl
+icc2_shell> get_blocks -all
+Warning: No block objects matched '*' (SEL-004)
+icc2_shell> get_blocks
+Warning: No block objects matched '*' (SEL-004)
+icc2_shell> get_blocks -help
+Usage: get_blocks    # Create a collection of blocks
+        [-open]                (Only match open blocks)
+        [-explicit]            (Only match explicitly opened blocks)
+        [-implicit]            (Only match implicitly opened blocks)
+        [-all]                 (Match open and closed blocks)
+        [-lib_cells]           (Find lib cell blocks also)
+        [-hierarchical]        (Search level-by-level in current block)
+        [-filter expression]   (Filter collection with 'expression')
+        [-quiet]               (Suppress all messages)
+        [-regexp]              (Patterns are full regular expressions)
+        [-nocase]              (Perform case-insensitive matching)
+        [-exact]               (Wildcards are considered as plain characters)
+        [-expect exact_count]  (Expect exactly this many matching objects: 
+                                Value >= 0)
+        [-expect_at_least minimum_count]
+                               (Expect at least this many matching objects: 
+                                Value >= 1)
+        [-expect_each_pattern_matches]
+                               (Each pattern must match at least one object)
+        [-of_objects of_objects]
+                               (Get blocks of these libs, modules or designs)
+        [patterns]             (Match block names against patterns)
+icc2_shell> get_blocks post_route
+Warning: No block objects matched 'post_route' (SEL-004)
+icc2_shell> open_block post_route
+icc2_shell> ls
+.
+..
+CLIBs
+PreFrameCheck
+Synopsys_stack_trace_21149.txt
+Synopsys_stack_trace_23144.txt
+Synopsys_stack_trace_24615.txt
+block_pg
+check_design2025Dec24122940.log
+check_design2025Dec24124011.log
+check_design2025Dec24124413.log
+check_design2025Dec24124648.log
+check_design2025Dec24124705.log
+check_design2025Dec24174441.log
+check_design2025Dec24180709.log
+check_design2025Dec24200907.log
+check_design2025Dec24203807.log
+check_design2025Dec25115645.log
+check_design2025Dec25150310.log
+check_design2025Dec25150618.log
+check_design2025Dec25153112.log
+check_design2025Dec25153336.log
+check_design2025Dec25173321.log
+check_design2025Dec25173507.log
+check_design2025Dec25191733.log
+check_design2025Dec25192140.log
+check_design2025Dec25193636.log
+check_design2025Dec25193841.log
+check_design2025Dec26140229.log
+check_design2025Dec26141103.log
+check_design2025Dec26162735.log
+check_design2025Dec26162902.log
+check_design2025Dec26182827.log
+check_design2025Dec26183025.log
+check_design2025Dec26185050.log
+check_design2025Dec26185208.log
+check_design2025Dec26195925.log
+check_design2025Dec26200519.log
+check_design2025Dec27115247.log
+check_design2025Dec27115644.log
+check_design2025Dec27121916.log
+check_design2025Dec27122029.log
+check_design2025Dec27131644.log
+check_design2025Dec27131735.log
+check_design2025Dec27133019.log
+check_design2025Dec27133051.log
+check_design2025Dec27155422.log
+check_design2025Dec27155508.log
+check_design2025Dec27181722.log
+check_design2025Dec27182009.log
+check_design2025Dec27184609.log
+check_design2025Dec27184703.log
+check_design2025Dec27205204.log
+check_design2025Dec27205406.log
+check_workspace.ems
+compile_pg_example.tcl
+crte_000021149.txt
+crte_000023144.txt
+default-20251224_nanodc.iitgn.ac.in_22152.svf
+default-20251224_nanodc.iitgn.ac.in_23271.svf
+default-20251224_nanodc.iitgn.ac.in_23779.svf
+default-20251224_nanodc.iitgn.ac.in_24262.svf
+default-20251224_nanodc.iitgn.ac.in_24594.svf
+default-20251224_nanodc.iitgn.ac.in_29252.svf
+default-20251224_nanodc.iitgn.ac.in_5282.svf
+default-20251225_nanodc.iitgn.ac.in_17824.svf
+default-20251225_nanodc.iitgn.ac.in_20780.svf
+default-20251225_nanodc.iitgn.ac.in_21149.svf
+default-20251225_nanodc.iitgn.ac.in_22451.svf
+default-20251225_nanodc.iitgn.ac.in_8875.svf
+default-20251226_nanodc.iitgn.ac.in_17493.svf
+default-20251226_nanodc.iitgn.ac.in_19328.svf
+default-20251226_nanodc.iitgn.ac.in_24615.svf
+default-20251226_nanodc.iitgn.ac.in_27078.svf
+default-20251226_nanodc.iitgn.ac.in_6010.svf
+default-20251227_nanodc.iitgn.ac.in_10478.svf
+default-20251227_nanodc.iitgn.ac.in_11918.svf
+default-20251227_nanodc.iitgn.ac.in_14080.svf
+default-20251227_nanodc.iitgn.ac.in_17007.svf
+default-20251227_nanodc.iitgn.ac.in_26304.svf
+default-20251227_nanodc.iitgn.ac.in_3805.svf
+default-20251227_nanodc.iitgn.ac.in_4796.svf
+default-20251227_nanodc.iitgn.ac.in_533.svf
+flex10.log
+flex144.log
+flex149.log
+flex252.log
+flex262.log
+flex271.log
+flex282.log
+flex304.log
+flex328.log
+flex451.log
+flex471.log
+flex478.log
+flex493.log
+flex503.log
+flex523.log
+flex533.log
+flex556.log
+flex594.log
+flex615.log
+flex7.log
+flex771.log
+flex779.log
+flex78.log
+flex780.log
+flex796.log
+flex80.log
+flex805.log
+flex824.log
+flex875.log
+flex918.log
+fp.tcl
+icc2_command.log
+icc2_common_setup.tcl
+icc2_dp_setup.tcl
+icc2_output.txt
+init_design.mcmm_example.auto_expanded.tcl
+init_design.read_parasitic_tech_example.tcl
+init_design.tech_setup.tcl
+io.tcl
+legalizer_debug_plots
+lm_command.log
+mabsT
+mlmp_dir
+oppp.rpt
+outputs_icc2
+pad_placement_constraints.tcl
+pns_example.tcl
+postroute_reports
+raven_wrapper.report_scenarios.rpt
+rpts_icc2
+tmp
+top.tcl
+top1.tcl
+work
+work_dir
+write_block_data.tcl
+write_data_dir
+icc2_shell> check_pg_connectivity
+Error: Current block is not defined. (DES-001)
+icc2_shell> open_block post_route
+icc2_shell> list_blocks
+0
+icc2_shell> cd write_data_dir/
+icc2_shell> ls
+.  ..  raven_wrapper
+icc2_shell> cd r
+Error: couldn't change working directory to 'r' (CMD-027)
+icc2_shell> cd raven_wrapper/
+icc2_shell> ls
+.                             raven_wrapper.icc2.out.upf
+..                            raven_wrapper.icc2.ws
+raven_wrapper.fm.v.gz         raven_wrapper.lef
+raven_wrapper.icc.floorplan   raven_wrapper.pt.v.gz
+raven_wrapper.icc.ws          raven_wrapper.sdc
+raven_wrapper.icc2.floorplan  raven_wrapper.sup.icc2.out.upf
+raven_wrapper.icc2.lvs.v.gz   raven_wrapper.vc_lp.v.gz
+icc2_shell> list_blocks
+0
+icc2_shell> open_block raven_wrapper:post_route
+Error: Library 'raven_wrapper' is not found. (LIB-011)
+icc2_shell> open_block post_route
+icc2_shell> open_block Nangate: post_route
+Error: extra positional option 'post_route' (CMD-012)
+icc2_shell> open_block Nangate:post_route
+Error: Library 'Nangate' is not found. (LIB-011)
+icc2_shell> cd ..
+icc2_shell> ls
+.  ..  raven_wrapper
+icc2_shell> cd..
+Error: unknown command 'cd..' (CMD-005)
+icc2_shell> cd ..
+icc2_shell> ls
+.
+..
+CLIBs
+PreFrameCheck
+Synopsys_stack_trace_21149.txt
+Synopsys_stack_trace_23144.txt
+Synopsys_stack_trace_24615.txt
+block_pg
+check_design2025Dec24122940.log
+check_design2025Dec24124011.log
+check_design2025Dec24124413.log
+check_design2025Dec24124648.log
+check_design2025Dec24124705.log
+check_design2025Dec24174441.log
+check_design2025Dec24180709.log
+check_design2025Dec24200907.log
+check_design2025Dec24203807.log
+check_design2025Dec25115645.log
+check_design2025Dec25150310.log
+check_design2025Dec25150618.log
+check_design2025Dec25153112.log
+check_design2025Dec25153336.log
+check_design2025Dec25173321.log
+check_design2025Dec25173507.log
+check_design2025Dec25191733.log
+check_design2025Dec25192140.log
+check_design2025Dec25193636.log
+check_design2025Dec25193841.log
+check_design2025Dec26140229.log
+check_design2025Dec26141103.log
+check_design2025Dec26162735.log
+check_design2025Dec26162902.log
+check_design2025Dec26182827.log
+check_design2025Dec26183025.log
+check_design2025Dec26185050.log
+check_design2025Dec26185208.log
+check_design2025Dec26195925.log
+check_design2025Dec26200519.log
+check_design2025Dec27115247.log
+check_design2025Dec27115644.log
+check_design2025Dec27121916.log
+check_design2025Dec27122029.log
+check_design2025Dec27131644.log
+check_design2025Dec27131735.log
+check_design2025Dec27133019.log
+check_design2025Dec27133051.log
+check_design2025Dec27155422.log
+check_design2025Dec27155508.log
+check_design2025Dec27181722.log
+check_design2025Dec27182009.log
+check_design2025Dec27184609.log
+check_design2025Dec27184703.log
+check_design2025Dec27205204.log
+check_design2025Dec27205406.log
+check_workspace.ems
+compile_pg_example.tcl
+crte_000021149.txt
+crte_000023144.txt
+default-20251224_nanodc.iitgn.ac.in_22152.svf
+default-20251224_nanodc.iitgn.ac.in_23271.svf
+default-20251224_nanodc.iitgn.ac.in_23779.svf
+default-20251224_nanodc.iitgn.ac.in_24262.svf
+default-20251224_nanodc.iitgn.ac.in_24594.svf
+default-20251224_nanodc.iitgn.ac.in_29252.svf
+default-20251224_nanodc.iitgn.ac.in_5282.svf
+default-20251225_nanodc.iitgn.ac.in_17824.svf
+default-20251225_nanodc.iitgn.ac.in_20780.svf
+default-20251225_nanodc.iitgn.ac.in_21149.svf
+default-20251225_nanodc.iitgn.ac.in_22451.svf
+default-20251225_nanodc.iitgn.ac.in_8875.svf
+default-20251226_nanodc.iitgn.ac.in_17493.svf
+default-20251226_nanodc.iitgn.ac.in_19328.svf
+default-20251226_nanodc.iitgn.ac.in_24615.svf
+default-20251226_nanodc.iitgn.ac.in_27078.svf
+default-20251226_nanodc.iitgn.ac.in_6010.svf
+default-20251227_nanodc.iitgn.ac.in_10478.svf
+default-20251227_nanodc.iitgn.ac.in_11918.svf
+default-20251227_nanodc.iitgn.ac.in_14080.svf
+default-20251227_nanodc.iitgn.ac.in_17007.svf
+default-20251227_nanodc.iitgn.ac.in_26304.svf
+default-20251227_nanodc.iitgn.ac.in_3805.svf
+default-20251227_nanodc.iitgn.ac.in_4796.svf
+default-20251227_nanodc.iitgn.ac.in_533.svf
+flex10.log
+flex144.log
+flex149.log
+flex252.log
+flex262.log
+flex271.log
+flex282.log
+flex304.log
+flex328.log
+flex451.log
+flex471.log
+flex478.log
+flex493.log
+flex503.log
+flex523.log
+flex533.log
+flex556.log
+flex594.log
+flex615.log
+flex7.log
+flex771.log
+flex779.log
+flex78.log
+flex780.log
+flex796.log
+flex80.log
+flex805.log
+flex824.log
+flex875.log
+flex918.log
+fp.tcl
+icc2_command.log
+icc2_common_setup.tcl
+icc2_dp_setup.tcl
+icc2_output.txt
+init_design.mcmm_example.auto_expanded.tcl
+init_design.read_parasitic_tech_example.tcl
+init_design.tech_setup.tcl
+io.tcl
+legalizer_debug_plots
+lm_command.log
+mabsT
+mlmp_dir
+oppp.rpt
+outputs_icc2
+pad_placement_constraints.tcl
+pns_example.tcl
+postroute_reports
+raven_wrapper.report_scenarios.rpt
+rpts_icc2
+tmp
+top.tcl
+top1.tcl
+work
+work_dir
+write_block_data.tcl
+write_data_dir
+icc2_shell> 
+Maximum memory usage for this session: 316.47 MB
+Maximum memory usage for this session including child processes: 316.47 MB
+CPU usage for this session:      8 seconds (  0.00 hours)
+Elapsed time for this session:   2200 seconds (  0.61 hours)
+Thank you for using IC Compiler II.
