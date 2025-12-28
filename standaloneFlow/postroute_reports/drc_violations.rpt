@@ -1,0 +1,40 @@
+****************************************
+Report : report_design_rules
+Version: U-2022.12-SP3
+Date   : Sun Dec 28 00:48:47 2025
+****************************************
+Name               Property Name                                               Value
+--------------------------------------------------------------------------------
+DESIGN_RULE_0      layer1                                                      via1
+                   layer2                                                      via2
+                   min_spacing                                                 0
+
+DESIGN_RULE_1      layer1                                                      via2
+                   layer2                                                      via3
+                   min_spacing                                                 0
+
+DESIGN_RULE_2      layer1                                                      via3
+                   layer2                                                      via4
+                   min_spacing                                                 0
+
+DESIGN_RULE_3      layer1                                                      via4
+                   layer2                                                      via5
+                   min_spacing                                                 0
+
+DESIGN_RULE_4      layer1                                                      via5
+                   layer2                                                      via6
+                   min_spacing                                                 0
+
+DESIGN_RULE_5      layer1                                                      via6
+                   layer2                                                      via7
+                   min_spacing                                                 0
+
+DESIGN_RULE_6      layer1                                                      via7
+                   layer2                                                      via8
+                   min_spacing                                                 0
+
+DESIGN_RULE_7      layer1                                                      via8
+                   layer2                                                      via9
+                   min_spacing                                                 0
+
+1

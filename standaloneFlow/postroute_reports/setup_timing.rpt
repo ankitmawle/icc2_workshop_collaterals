@@ -1,0 +1,907 @@
+[icc2-lic Sun Dec 28 00:48:29 2025] Command 'report_timing' requires licenses
+[icc2-lic Sun Dec 28 00:48:29 2025] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Sun Dec 28 00:48:29 2025] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sun Dec 28 00:48:29 2025] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sun Dec 28 00:48:29 2025] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[icc2-lic Sun Dec 28 00:48:29 2025] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Sun Dec 28 00:48:29 2025] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Sun Dec 28 00:48:29 2025] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Sun Dec 28 00:48:29 2025] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sun Dec 28 00:48:29 2025] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sun Dec 28 00:48:29 2025] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sun Dec 28 00:48:29 2025] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sun Dec 28 00:48:29 2025] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[icc2-lic Sun Dec 28 00:48:29 2025] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Sun Dec 28 00:48:29 2025] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Sun Dec 28 00:48:29 2025] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Sun Dec 28 00:48:29 2025] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sun Dec 28 00:48:29 2025] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sun Dec 28 00:48:29 2025] Check-out of alternate set of keys directly with queueing was successful
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 10
+        -report_by design
+Design : raven_wrapper
+Version: U-2022.12-SP3
+Date   : Sun Dec 28 00:48:29 2025
+****************************************
+
+  Startpoint: ext_reset (input port clocked by ext_clk)
+  Endpoint: _34675_ (rising edge-triggered flip-flop clocked by pll_clk)
+  Mode: func1
+  Corner: func1
+  Scenario: func1
+  Path Group: **in2reg_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock ext_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 4.58      4.58
+  input external delay                             0.60      5.18 r
+  ext_reset (in)                                   0.00      5.18 r
+  ext_reset_buf/DI (PADINC)                        5.10     10.28 r ~
+  copt_gre_mt_inst_78958/Z (CLKBUF_X1)             0.71     10.99 r
+  copt_gre_mt_inst_78957/Z (BUF_X1)                0.03     11.02 r
+  copt_gre_mt_inst_76714/Z (CLKBUF_X1)             0.03     11.05 r
+  ZBUF_2_inst_71611/Z (BUF_X1)                     0.03     11.08 r
+  ZBUF_2_inst_71629/Z (CLKBUF_X3)                  0.07     11.15 r
+  _19844_/ZN (OR2_X2)                              0.18     11.33 r
+  HFSINV_49353_33199/ZN (INV_X2)                   0.11     11.44 f
+  ZBUF_439_inst_57363/Z (BUF_X8)                   0.11     11.55 f
+  HFSINV_8095_33183/ZN (INV_X4)                    0.27     11.82 r
+  ZBUF_10447_inst_43132/Z (CLKBUF_X3)              0.17     11.98 r
+  copt_gre_mt_inst_74924/Z (CLKBUF_X3)             0.13     12.11 r
+  ctmTdsLR_1_72621/ZN (OR2_X1)                     0.17     12.28 r
+  HFSINV_132_2300/ZN (INV_X1)                      0.04     12.32 f
+  _21090_/ZN (NAND3_X2)                            0.09     12.41 r
+  _21091_/ZN (NOR2_X1)                             0.09     12.50 f
+  ctmTdsLR_2_72886_roptpi_73616/ZN (OR2_X1)        0.10     12.61 f
+  ZBUF_3015_inst_44089/Z (CLKBUF_X3)               0.14     12.75 f
+  _21108_/ZN (NAND2_X1)                            0.09     12.84 r
+  _21109_/ZN (OAI21_X1)                            0.03     12.87 f
+  ZBUF_17_inst_60825/Z (CLKBUF_X1)                 0.05     12.92 f
+  ctmTdsLR_1_34496/ZN (AOI22_X1)                   0.06     12.98 r
+  ctmTdsLR_2_34497/ZN (NAND2_X1)                   0.06     13.04 f
+  _21116_/ZN (AND2_X2)                             0.07     13.11 f
+  _21117_/ZN (NAND2_X1)                            0.09     13.20 r
+  copt_h_inst_74192/Z (CLKBUF_X1)                  0.04     13.25 r
+  copt_h_inst_74191/Z (CLKBUF_X1)                  0.03     13.28 r
+  copt_h_inst_74190/Z (CLKBUF_X1)                  0.03     13.30 r
+  copt_h_inst_74189/Z (CLKBUF_X1)                  0.03     13.33 r
+  copt_h_inst_74188/Z (CLKBUF_X1)                  0.03     13.36 r
+  copt_h_inst_74187/Z (CLKBUF_X1)                  0.03     13.39 r
+  copt_h_inst_74186/Z (CLKBUF_X1)                  0.03     13.43 r
+  copt_h_inst_74185/Z (CLKBUF_X1)                  0.03     13.45 r
+  copt_h_inst_74184/Z (CLKBUF_X1)                  0.03     13.48 r
+  copt_h_inst_74183/Z (CLKBUF_X1)                  0.03     13.52 r
+  copt_h_inst_74182/Z (CLKBUF_X1)                  0.03     13.54 r
+  copt_h_inst_74181/Z (CLKBUF_X1)                  0.03     13.57 r
+  copt_h_inst_74180/Z (CLKBUF_X1)                  0.03     13.60 r
+  copt_h_inst_74179/Z (CLKBUF_X1)                  0.03     13.64 r
+  copt_h_inst_74178/Z (CLKBUF_X1)                  0.04     13.68 r
+  copt_h_inst_74176/Z (CLKBUF_X1)                  0.03     13.71 r
+  copt_h_inst_74175/Z (CLKBUF_X1)                  0.03     13.74 r
+  copt_h_inst_74174/Z (CLKBUF_X1)                  0.03     13.77 r
+  copt_h_inst_74173/Z (CLKBUF_X1)                  0.04     13.81 r
+  copt_gre_mt_inst_75077/Z (CLKBUF_X1)             0.15     13.96 r
+  _21118_/ZN (AOI21_X1)                            0.09     14.05 f
+  _21128_/ZN (NOR2_X2)                             0.09     14.15 r
+  ZBUF_20_inst_60316/Z (CLKBUF_X2)                 0.06     14.21 r
+  HFSINV_340_2944/ZN (INV_X1)                      0.03     14.24 f
+  _23259_/ZN (OR2_X1)                              0.08     14.31 f
+  ZBUF_1913_inst_59668/Z (BUF_X4)                  0.05     14.36 f
+  HFSINV_4554_32895/ZN (INV_X4)                    0.21     14.56 r
+  _33017_/ZN (OAI211_X1)                           0.20     14.76 f
+  _33018_/ZN (NAND2_X1)                            0.06     14.82 r
+  _33019_/ZN (AOI21_X1)                            0.03     14.85 f
+  copt_gre_mt_inst_75342/Z (CLKBUF_X1)             0.10     14.95 f
+  ZBUF_2_inst_60353/Z (CLKBUF_X2)                  0.06     15.01 f
+  copt_h_inst_74270/Z (CLKBUF_X1)                  0.05     15.06 f
+  copt_h_inst_74289/Z (CLKBUF_X1)                  0.03     15.09 f
+  copt_h_inst_74288/Z (CLKBUF_X1)                  0.03     15.11 f
+  copt_h_inst_74287/Z (CLKBUF_X1)                  0.03     15.14 f
+  copt_h_inst_74286/Z (CLKBUF_X1)                  0.03     15.18 f
+  copt_h_inst_74271/Z (CLKBUF_X1)                  0.03     15.21 f
+  copt_h_inst_74272/Z (CLKBUF_X1)                  0.03     15.24 f
+  copt_h_inst_74273/Z (CLKBUF_X1)                  0.03     15.27 f
+  copt_h_inst_74274/Z (CLKBUF_X1)                  0.03     15.29 f
+  copt_h_inst_74285/Z (CLKBUF_X1)                  0.03     15.32 f
+  copt_h_inst_74284/Z (CLKBUF_X1)                  0.03     15.35 f
+  copt_h_inst_74283/Z (CLKBUF_X1)                  0.03     15.38 f
+  copt_h_inst_74282/Z (CLKBUF_X1)                  0.03     15.41 f
+  copt_h_inst_74281/Z (CLKBUF_X1)                  0.04     15.45 f
+  copt_h_inst_74280/Z (CLKBUF_X1)                  0.04     15.49 f
+  copt_h_inst_74279/Z (CLKBUF_X1)                  0.03     15.52 f
+  copt_h_inst_74278/Z (CLKBUF_X1)                  0.03     15.56 f
+  copt_h_inst_74277/Z (CLKBUF_X1)                  0.04     15.60 f
+  copt_h_inst_74276/Z (CLKBUF_X1)                  0.04     15.64 f
+  copt_h_inst_74275/Z (CLKBUF_X1)                  0.03     15.67 f
+  copt_h_inst_74345/Z (CLKBUF_X1)                  0.13     15.80 f
+  _34675_/D (DFF_X1)                               0.02     15.82 f
+  data arrival time                                         15.82
+
+  clock pll_clk (rise edge)                       10.00     10.00
+  clock network delay (propagated)                 5.19     15.19
+  _34675_/CK (DFF_X1)                              0.00     15.19 r
+  library setup time                              -0.06     15.13
+  data required time                                        15.13
+  ------------------------------------------------------------------------
+  data required time                                        15.13
+  data arrival time                                        -15.82
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.69
+
+
+
+  Startpoint: ext_reset (input port clocked by ext_clk)
+  Endpoint: _34828_ (rising edge-triggered flip-flop clocked by pll_clk)
+  Mode: func1
+  Corner: func1
+  Scenario: func1
+  Path Group: **in2reg_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock ext_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 4.58      4.58
+  input external delay                             0.60      5.18 r
+  ext_reset (in)                                   0.00      5.18 r
+  ext_reset_buf/DI (PADINC)                        5.10     10.28 r ~
+  copt_gre_mt_inst_78958/Z (CLKBUF_X1)             0.71     10.99 r
+  copt_gre_mt_inst_78957/Z (BUF_X1)                0.03     11.02 r
+  copt_gre_mt_inst_76714/Z (CLKBUF_X1)             0.03     11.05 r
+  ZBUF_2_inst_71611/Z (BUF_X1)                     0.03     11.08 r
+  ZBUF_2_inst_71629/Z (CLKBUF_X3)                  0.07     11.15 r
+  _19844_/ZN (OR2_X2)                              0.18     11.33 r
+  HFSINV_49353_33199/ZN (INV_X2)                   0.11     11.44 f
+  ZBUF_439_inst_57363/Z (BUF_X8)                   0.11     11.55 f
+  HFSINV_8095_33183/ZN (INV_X4)                    0.27     11.82 r
+  ZBUF_10447_inst_43132/Z (CLKBUF_X3)              0.17     11.98 r
+  copt_gre_mt_inst_74924/Z (CLKBUF_X3)             0.13     12.11 r
+  ctmTdsLR_1_72621/ZN (OR2_X1)                     0.17     12.28 r
+  HFSINV_132_2300/ZN (INV_X1)                      0.04     12.32 f
+  _21090_/ZN (NAND3_X2)                            0.09     12.41 r
+  _21091_/ZN (NOR2_X1)                             0.09     12.50 f
+  ctmTdsLR_2_72886_roptpi_73616/ZN (OR2_X1)        0.10     12.61 f
+  ZBUF_3015_inst_44089/Z (CLKBUF_X3)               0.14     12.75 f
+  _21108_/ZN (NAND2_X1)                            0.09     12.84 r
+  _21109_/ZN (OAI21_X1)                            0.03     12.87 f
+  ZBUF_17_inst_60825/Z (CLKBUF_X1)                 0.05     12.92 f
+  ctmTdsLR_1_34496/ZN (AOI22_X1)                   0.06     12.98 r
+  ctmTdsLR_2_34497/ZN (NAND2_X1)                   0.06     13.04 f
+  _21116_/ZN (AND2_X2)                             0.07     13.11 f
+  _21117_/ZN (NAND2_X1)                            0.09     13.20 r
+  copt_h_inst_74192/Z (CLKBUF_X1)                  0.04     13.25 r
+  copt_h_inst_74191/Z (CLKBUF_X1)                  0.03     13.28 r
+  copt_h_inst_74190/Z (CLKBUF_X1)                  0.03     13.30 r
+  copt_h_inst_74189/Z (CLKBUF_X1)                  0.03     13.33 r
+  copt_h_inst_74188/Z (CLKBUF_X1)                  0.03     13.36 r
+  copt_h_inst_74187/Z (CLKBUF_X1)                  0.03     13.39 r
+  copt_h_inst_74186/Z (CLKBUF_X1)                  0.03     13.43 r
+  copt_h_inst_74185/Z (CLKBUF_X1)                  0.03     13.45 r
+  copt_h_inst_74184/Z (CLKBUF_X1)                  0.03     13.48 r
+  copt_h_inst_74183/Z (CLKBUF_X1)                  0.03     13.52 r
+  copt_h_inst_74182/Z (CLKBUF_X1)                  0.03     13.54 r
+  copt_h_inst_74181/Z (CLKBUF_X1)                  0.03     13.57 r
+  copt_h_inst_74180/Z (CLKBUF_X1)                  0.03     13.60 r
+  copt_h_inst_74179/Z (CLKBUF_X1)                  0.03     13.64 r
+  copt_h_inst_74178/Z (CLKBUF_X1)                  0.04     13.68 r
+  copt_h_inst_74176/Z (CLKBUF_X1)                  0.03     13.71 r
+  copt_h_inst_74175/Z (CLKBUF_X1)                  0.03     13.74 r
+  copt_h_inst_74174/Z (CLKBUF_X1)                  0.03     13.77 r
+  copt_h_inst_74173/Z (CLKBUF_X1)                  0.04     13.81 r
+  copt_gre_mt_inst_75077/Z (CLKBUF_X1)             0.15     13.96 r
+  _21118_/ZN (AOI21_X1)                            0.09     14.05 f
+  _21128_/ZN (NOR2_X2)                             0.09     14.15 r
+  ZBUF_20_inst_60316/Z (CLKBUF_X2)                 0.06     14.21 r
+  _30546_/ZN (NAND2_X1)                            0.06     14.27 f
+  copt_gre_mt_inst_75691/Z (BUF_X16)               0.06     14.32 f
+  _30549_/ZN (NOR2_X2)                             0.17     14.50 r
+  _30569_/ZN (NAND2_X1)                            0.07     14.57 f
+  _30664_/ZN (NOR2_X2)                             0.11     14.68 r
+  ZBUF_201_inst_41584/Z (BUF_X4)                   0.04     14.72 r
+  _30759_/ZN (OAI22_X1)                            0.06     14.78 f
+  copt_gre_mt_inst_76943/Z (CLKBUF_X1)             0.10     14.88 f
+  copt_gre_mt_inst_76942/Z (CLKBUF_X1)             0.11     14.99 f
+  copt_gre_mt_inst_76941/Z (CLKBUF_X1)             0.10     15.10 f
+  ZBUF_82_inst_60816/Z (CLKBUF_X3)                 0.05     15.15 f
+  copt_h_inst_74329/Z (CLKBUF_X1)                  0.03     15.17 f
+  copt_h_inst_74328/Z (CLKBUF_X1)                  0.03     15.20 f
+  copt_h_inst_74327/Z (CLKBUF_X1)                  0.06     15.26 f
+  copt_h_inst_74326/Z (CLKBUF_X1)                  0.05     15.31 f
+  copt_h_inst_74325/Z (CLKBUF_X1)                  0.04     15.34 f
+  copt_h_inst_74331/Z (CLKBUF_X1)                  0.07     15.41 f
+  copt_h_inst_74330/Z (CLKBUF_X1)                  0.07     15.48 f
+  ZBUF_3_inst_60814/Z (BUF_X4)                     0.04     15.53 f
+  _34828_/D (DFF_X1)                               0.16     15.68 f
+  data arrival time                                         15.68
+
+  clock pll_clk (rise edge)                       10.00     10.00
+  clock network delay (propagated)                 5.21     15.21
+  _34828_/CK (DFF_X1)                              0.00     15.21 r
+  library setup time                              -0.07     15.14
+  data required time                                        15.14
+  ------------------------------------------------------------------------
+  data required time                                        15.14
+  data arrival time                                        -15.68
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.54
+
+
+
+  Startpoint: ext_reset (input port clocked by ext_clk)
+  Endpoint: _34663_ (rising edge-triggered flip-flop clocked by pll_clk)
+  Mode: func1
+  Corner: func1
+  Scenario: func1
+  Path Group: **in2reg_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock ext_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 4.58      4.58
+  input external delay                             0.60      5.18 r
+  ext_reset (in)                                   0.00      5.18 r
+  ext_reset_buf/DI (PADINC)                        5.10     10.28 r ~
+  copt_gre_mt_inst_78958/Z (CLKBUF_X1)             0.71     10.99 r
+  copt_gre_mt_inst_78957/Z (BUF_X1)                0.03     11.02 r
+  copt_gre_mt_inst_76714/Z (CLKBUF_X1)             0.03     11.05 r
+  ZBUF_2_inst_71611/Z (BUF_X1)                     0.03     11.08 r
+  ZBUF_2_inst_71629/Z (CLKBUF_X3)                  0.07     11.15 r
+  _19844_/ZN (OR2_X2)                              0.18     11.33 r
+  HFSINV_49353_33199/ZN (INV_X2)                   0.11     11.44 f
+  ZBUF_439_inst_57363/Z (BUF_X8)                   0.11     11.55 f
+  HFSINV_8095_33183/ZN (INV_X4)                    0.27     11.82 r
+  ZBUF_10447_inst_43132/Z (CLKBUF_X3)              0.17     11.98 r
+  copt_gre_mt_inst_74924/Z (CLKBUF_X3)             0.13     12.11 r
+  ctmTdsLR_1_72621/ZN (OR2_X1)                     0.17     12.28 r
+  HFSINV_132_2300/ZN (INV_X1)                      0.04     12.32 f
+  _21090_/ZN (NAND3_X2)                            0.09     12.41 r
+  _21091_/ZN (NOR2_X1)                             0.09     12.50 f
+  ctmTdsLR_2_72886_roptpi_73616/ZN (OR2_X1)        0.10     12.61 f
+  ZBUF_3015_inst_44089/Z (CLKBUF_X3)               0.14     12.75 f
+  _21109_/ZN (OAI21_X1)                            0.12     12.86 r
+  ZBUF_17_inst_60825/Z (CLKBUF_X1)                 0.06     12.92 r
+  ctmTdsLR_1_34496/ZN (AOI22_X1)                   0.03     12.95 f
+  ctmTdsLR_2_34497/ZN (NAND2_X1)                   0.07     13.02 r
+  _21116_/ZN (AND2_X2)                             0.08     13.10 r
+  _21117_/ZN (NAND2_X1)                            0.09     13.19 f
+  copt_h_inst_74192/Z (CLKBUF_X1)                  0.04     13.23 f
+  copt_h_inst_74191/Z (CLKBUF_X1)                  0.03     13.26 f
+  copt_h_inst_74190/Z (CLKBUF_X1)                  0.03     13.29 f
+  copt_h_inst_74189/Z (CLKBUF_X1)                  0.03     13.32 f
+  copt_h_inst_74188/Z (CLKBUF_X1)                  0.03     13.35 f
+  copt_h_inst_74187/Z (CLKBUF_X1)                  0.03     13.38 f
+  copt_h_inst_74186/Z (CLKBUF_X1)                  0.03     13.41 f
+  copt_h_inst_74185/Z (CLKBUF_X1)                  0.03     13.44 f
+  copt_h_inst_74184/Z (CLKBUF_X1)                  0.03     13.47 f
+  copt_h_inst_74183/Z (CLKBUF_X1)                  0.03     13.50 f
+  copt_h_inst_74182/Z (CLKBUF_X1)                  0.03     13.53 f
+  copt_h_inst_74181/Z (CLKBUF_X1)                  0.03     13.56 f
+  copt_h_inst_74180/Z (CLKBUF_X1)                  0.03     13.59 f
+  copt_h_inst_74179/Z (CLKBUF_X1)                  0.03     13.62 f
+  copt_h_inst_74178/Z (CLKBUF_X1)                  0.04     13.66 f
+  copt_h_inst_74176/Z (CLKBUF_X1)                  0.03     13.70 f
+  copt_h_inst_74175/Z (CLKBUF_X1)                  0.03     13.73 f
+  copt_h_inst_74174/Z (CLKBUF_X1)                  0.03     13.76 f
+  copt_h_inst_74173/Z (CLKBUF_X1)                  0.04     13.80 f
+  copt_gre_mt_inst_75077/Z (CLKBUF_X1)             0.16     13.95 f
+  _21118_/ZN (AOI21_X1)                            0.16     14.12 r
+  _21128_/ZN (NOR2_X2)                             0.04     14.16 f
+  ZBUF_20_inst_60316/Z (CLKBUF_X2)                 0.06     14.22 f
+  HFSINV_340_2944/ZN (INV_X1)                      0.05     14.26 r
+  _23259_/ZN (OR2_X1)                              0.07     14.33 r
+  ZBUF_1913_inst_59668/Z (BUF_X4)                  0.07     14.39 r
+  HFSINV_4554_32895/ZN (INV_X4)                    0.17     14.57 f
+  _29720_/ZN (AOI22_X2)                            0.13     14.70 r
+  ZBUF_603_inst_41469/Z (CLKBUF_X3)                0.08     14.78 r
+  _29731_/ZN (OAI21_X1)                            0.14     14.92 f
+  ZBUF_2_inst_56020/Z (CLKBUF_X3)                  0.07     15.00 f
+  copt_gre_mt_inst_76500/Z (CLKBUF_X1)             0.17     15.16 f
+  copt_gre_mt_inst_76499/Z (CLKBUF_X1)             0.19     15.35 f
+  copt_gre_mt_inst_76498/Z (CLKBUF_X1)             0.18     15.53 f
+  _34663_/D (DFF_X1)                               0.04     15.57 f
+  data arrival time                                         15.57
+
+  clock pll_clk (rise edge)                       10.00     10.00
+  clock network delay (propagated)                 5.14     15.14
+  _34663_/CK (DFF_X1)                              0.00     15.14 r
+  library setup time                              -0.07     15.08
+  data required time                                        15.08
+  ------------------------------------------------------------------------
+  data required time                                        15.08
+  data arrival time                                        -15.57
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.49
+
+
+
+  Startpoint: ext_reset (input port clocked by ext_clk)
+  Endpoint: _34296_ (rising edge-triggered flip-flop clocked by pll_clk)
+  Mode: func1
+  Corner: func1
+  Scenario: func1
+  Path Group: **in2reg_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock ext_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 4.58      4.58
+  input external delay                             0.60      5.18 r
+  ext_reset (in)                                   0.00      5.18 r
+  ext_reset_buf/DI (PADINC)                        5.10     10.28 r ~
+  copt_gre_mt_inst_78958/Z (CLKBUF_X1)             0.71     10.99 r
+  copt_gre_mt_inst_78957/Z (BUF_X1)                0.03     11.02 r
+  copt_gre_mt_inst_76714/Z (CLKBUF_X1)             0.03     11.05 r
+  ZBUF_2_inst_71611/Z (BUF_X1)                     0.03     11.08 r
+  ZBUF_2_inst_71629/Z (CLKBUF_X3)                  0.07     11.15 r
+  _19844_/ZN (OR2_X2)                              0.18     11.33 r
+  HFSINV_49353_33199/ZN (INV_X2)                   0.11     11.44 f
+  ZBUF_439_inst_57363/Z (BUF_X8)                   0.11     11.55 f
+  HFSINV_8095_33183/ZN (INV_X4)                    0.27     11.82 r
+  ZBUF_10447_inst_43132/Z (CLKBUF_X3)              0.17     11.98 r
+  copt_gre_mt_inst_74924/Z (CLKBUF_X3)             0.13     12.11 r
+  ctmTdsLR_1_72621/ZN (OR2_X1)                     0.17     12.28 r
+  HFSINV_132_2300/ZN (INV_X1)                      0.04     12.32 f
+  _21090_/ZN (NAND3_X2)                            0.09     12.41 r
+  _21091_/ZN (NOR2_X1)                             0.09     12.50 f
+  ctmTdsLR_2_72886_roptpi_73616/ZN (OR2_X1)        0.10     12.61 f
+  ZBUF_3015_inst_44089/Z (CLKBUF_X3)               0.14     12.75 f
+  _21109_/ZN (OAI21_X1)                            0.12     12.86 r
+  ZBUF_17_inst_60825/Z (CLKBUF_X1)                 0.06     12.92 r
+  ctmTdsLR_1_34496/ZN (AOI22_X1)                   0.03     12.95 f
+  ctmTdsLR_2_34497/ZN (NAND2_X1)                   0.07     13.02 r
+  _21116_/ZN (AND2_X2)                             0.08     13.10 r
+  _21117_/ZN (NAND2_X1)                            0.09     13.19 f
+  copt_h_inst_74192/Z (CLKBUF_X1)                  0.04     13.23 f
+  copt_h_inst_74191/Z (CLKBUF_X1)                  0.03     13.26 f
+  copt_h_inst_74190/Z (CLKBUF_X1)                  0.03     13.29 f
+  copt_h_inst_74189/Z (CLKBUF_X1)                  0.03     13.32 f
+  copt_h_inst_74188/Z (CLKBUF_X1)                  0.03     13.35 f
+  copt_h_inst_74187/Z (CLKBUF_X1)                  0.03     13.38 f
+  copt_h_inst_74186/Z (CLKBUF_X1)                  0.03     13.41 f
+  copt_h_inst_74185/Z (CLKBUF_X1)                  0.03     13.44 f
+  copt_h_inst_74184/Z (CLKBUF_X1)                  0.03     13.47 f
+  copt_h_inst_74183/Z (CLKBUF_X1)                  0.03     13.50 f
+  copt_h_inst_74182/Z (CLKBUF_X1)                  0.03     13.53 f
+  copt_h_inst_74181/Z (CLKBUF_X1)                  0.03     13.56 f
+  copt_h_inst_74180/Z (CLKBUF_X1)                  0.03     13.59 f
+  copt_h_inst_74179/Z (CLKBUF_X1)                  0.03     13.62 f
+  copt_h_inst_74178/Z (CLKBUF_X1)                  0.04     13.66 f
+  copt_h_inst_74176/Z (CLKBUF_X1)                  0.03     13.70 f
+  copt_h_inst_74175/Z (CLKBUF_X1)                  0.03     13.73 f
+  copt_h_inst_74174/Z (CLKBUF_X1)                  0.03     13.76 f
+  copt_h_inst_74173/Z (CLKBUF_X1)                  0.04     13.80 f
+  copt_gre_mt_inst_75077/Z (CLKBUF_X1)             0.16     13.95 f
+  _21118_/ZN (AOI21_X1)                            0.16     14.12 r
+  _21128_/ZN (NOR2_X2)                             0.04     14.16 f
+  _21129_/ZN (NOR2_X2)                             0.10     14.25 r
+  _27915_/ZN (OR2_X1)                              0.13     14.39 r
+  ZBUF_1647_inst_60946/Z (BUF_X4)                  0.06     14.44 r
+  copt_gre_mt_inst_75820/Z (BUF_X16)               0.03     14.47 r
+  HFSINV_2981_32584/ZN (INV_X2)                    0.06     14.53 f
+  _28028_/ZN (OAI22_X1)                            0.12     14.66 r
+  ZBUF_315_inst_59692/Z (CLKBUF_X2)                0.08     14.73 r
+  ctmTdsLR_1_5281/ZN (AOI221_X4)                   0.09     14.82 f
+  _28101_/ZN (AOI22_X1)                            0.15     14.97 r
+  ZBUF_2_inst_55533/Z (CLKBUF_X3)                  0.10     15.07 r
+  copt_gre_mt_inst_76525/Z (CLKBUF_X1)             0.15     15.22 r
+  copt_gre_mt_inst_76524/Z (CLKBUF_X1)             0.15     15.38 r
+  copt_gre_mt_inst_76523/Z (CLKBUF_X1)             0.19     15.57 r
+  _34296_/D (DFF_X1)                               0.04     15.61 r
+  data arrival time                                         15.61
+
+  clock pll_clk (rise edge)                       10.00     10.00
+  clock network delay (propagated)                 5.19     15.19
+  _34296_/CK (DFF_X1)                              0.00     15.19 r
+  library setup time                              -0.04     15.15
+  data required time                                        15.15
+  ------------------------------------------------------------------------
+  data required time                                        15.15
+  data arrival time                                        -15.61
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.46
+
+
+
+  Startpoint: ext_reset (input port clocked by ext_clk)
+  Endpoint: _33864_ (rising edge-triggered flip-flop clocked by pll_clk)
+  Mode: func1
+  Corner: func1
+  Scenario: func1
+  Path Group: **in2reg_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock ext_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 4.58      4.58
+  input external delay                             0.60      5.18 r
+  ext_reset (in)                                   0.00      5.18 r
+  ext_reset_buf/DI (PADINC)                        5.10     10.28 r ~
+  copt_gre_mt_inst_78958/Z (CLKBUF_X1)             0.71     10.99 r
+  copt_gre_mt_inst_78957/Z (BUF_X1)                0.03     11.02 r
+  copt_gre_mt_inst_76714/Z (CLKBUF_X1)             0.03     11.05 r
+  ZBUF_2_inst_71611/Z (BUF_X1)                     0.03     11.08 r
+  ZBUF_2_inst_71629/Z (CLKBUF_X3)                  0.07     11.15 r
+  _19844_/ZN (OR2_X2)                              0.18     11.33 r
+  HFSINV_49353_33199/ZN (INV_X2)                   0.11     11.44 f
+  ZBUF_439_inst_57363/Z (BUF_X8)                   0.11     11.55 f
+  HFSINV_8095_33183/ZN (INV_X4)                    0.27     11.82 r
+  ZINV_3680_inst_60925/ZN (INV_X1)                 0.13     11.94 f
+  ZINV_2249_inst_60922/ZN (INV_X2)                 0.14     12.09 r
+  ctmTdsLR_4_34609/ZN (NOR2_X1)                    0.10     12.18 f
+  copt_gre_mt_inst_75501/Z (CLKBUF_X3)             0.11     12.30 f
+  _21831_/ZN (NAND2_X1)                            0.21     12.51 r
+  ZBUF_39_inst_60522/Z (CLKBUF_X2)                 0.07     12.58 r
+  _31360_/ZN (NOR2_X1)                             0.02     12.60 f
+  ZBUF_13_inst_60126/Z (CLKBUF_X3)                 0.12     12.72 f
+  ZBUF_50_inst_60525/Z (CLKBUF_X1)                 0.17     12.89 f
+  copt_gre_mt_inst_75787/Z (CLKBUF_X1)             0.14     13.03 f
+  copt_gre_mt_inst_75786/Z (CLKBUF_X1)             0.14     13.17 f
+  copt_gre_mt_inst_75785/Z (CLKBUF_X1)             0.14     13.30 f
+  copt_gre_mt_inst_75784/Z (CLKBUF_X1)             0.13     13.43 f
+  copt_gre_mt_inst_75783/Z (CLKBUF_X1)             0.14     13.57 f
+  ZBUF_11857_inst_47436/Z (BUF_X16)                0.07     13.65 f
+  ZBUF_10555_inst_47433/Z (BUF_X4)                 0.17     13.81 f
+  _31415_/ZN (NOR2_X1)                             0.46     14.27 r
+  copt_gre_mt_inst_75901/Z (CLKBUF_X1)             0.23     14.50 r
+  _31416_/ZN (AOI21_X1)                            0.04     14.55 f
+  ZBUF_1259_inst_60301/Z (CLKBUF_X3)               0.09     14.64 f
+  ZINV_760_inst_60299/ZN (INV_X2)                  0.17     14.81 r
+  ZINV_450_inst_60298/ZN (INV_X4)                  0.07     14.88 f
+  ZINV_251_inst_60297/ZN (INV_X2)                  0.14     15.01 r
+  ZINV_137_inst_60296/ZN (INV_X4)                  0.09     15.10 f
+  ZINV_76_inst_60295/ZN (INV_X4)                   0.15     15.25 r
+  ZINV_26_inst_60294/ZN (INV_X2)                   0.11     15.37 f
+  copt_gre_mt_inst_78914/Z (CLKBUF_X3)             0.16     15.53 f
+  _33864_/D (DFF_X1)                               0.10     15.63 f
+  data arrival time                                         15.63
+
+  clock pll_clk (rise edge)                       10.00     10.00
+  clock network delay (propagated)                 5.28     15.28
+  _33864_/CK (DFF_X1)                              0.00     15.28 r
+  library setup time                              -0.07     15.22
+  data required time                                        15.22
+  ------------------------------------------------------------------------
+  data required time                                        15.22
+  data arrival time                                        -15.63
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.41
+
+
+
+  Startpoint: ext_reset (input port clocked by ext_clk)
+  Endpoint: _33847_ (rising edge-triggered flip-flop clocked by pll_clk)
+  Mode: func1
+  Corner: func1
+  Scenario: func1
+  Path Group: **in2reg_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock ext_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 4.58      4.58
+  input external delay                             0.60      5.18 r
+  ext_reset (in)                                   0.00      5.18 r
+  ext_reset_buf/DI (PADINC)                        5.10     10.28 r ~
+  copt_gre_mt_inst_78958/Z (CLKBUF_X1)             0.71     10.99 r
+  copt_gre_mt_inst_78957/Z (BUF_X1)                0.03     11.02 r
+  copt_gre_mt_inst_76714/Z (CLKBUF_X1)             0.03     11.05 r
+  ZBUF_2_inst_71611/Z (BUF_X1)                     0.03     11.08 r
+  ZBUF_2_inst_71629/Z (CLKBUF_X3)                  0.07     11.15 r
+  _19844_/ZN (OR2_X2)                              0.18     11.33 r
+  HFSINV_49353_33199/ZN (INV_X2)                   0.11     11.44 f
+  ZBUF_439_inst_57363/Z (BUF_X8)                   0.11     11.55 f
+  HFSINV_8095_33183/ZN (INV_X4)                    0.27     11.82 r
+  ZINV_3680_inst_60925/ZN (INV_X1)                 0.13     11.94 f
+  ZINV_2249_inst_60922/ZN (INV_X2)                 0.14     12.09 r
+  ctmTdsLR_4_34609/ZN (NOR2_X1)                    0.10     12.18 f
+  copt_gre_mt_inst_75501/Z (CLKBUF_X3)             0.11     12.30 f
+  _21831_/ZN (NAND2_X1)                            0.21     12.51 r
+  ZBUF_39_inst_60522/Z (CLKBUF_X2)                 0.07     12.58 r
+  _31360_/ZN (NOR2_X1)                             0.02     12.60 f
+  ZBUF_13_inst_60126/Z (CLKBUF_X3)                 0.12     12.72 f
+  ZBUF_50_inst_60525/Z (CLKBUF_X1)                 0.17     12.89 f
+  copt_gre_mt_inst_75787/Z (CLKBUF_X1)             0.14     13.03 f
+  copt_gre_mt_inst_75786/Z (CLKBUF_X1)             0.14     13.17 f
+  copt_gre_mt_inst_75785/Z (CLKBUF_X1)             0.14     13.30 f
+  copt_gre_mt_inst_75784/Z (CLKBUF_X1)             0.13     13.43 f
+  copt_gre_mt_inst_75783/Z (CLKBUF_X1)             0.14     13.57 f
+  ZBUF_11857_inst_47436/Z (BUF_X16)                0.07     13.65 f
+  ZBUF_10555_inst_47433/Z (BUF_X4)                 0.17     13.81 f
+  ctmTdsLR_1_72001/Z (MUX2_X1)                     0.44     14.25 f
+  ZBUF_292_inst_73972/Z (CLKBUF_X3)                0.10     14.34 f
+  ZBUF_149_inst_73971/Z (CLKBUF_X3)                0.16     14.50 f
+  ZBUF_81_inst_73970/Z (CLKBUF_X2)                 0.17     14.68 f
+  ZBUF_35_inst_73969/Z (CLKBUF_X3)                 0.17     14.85 f
+  ZBUF_12_inst_73968/Z (CLKBUF_X3)                 0.25     15.09 f
+  ZINV_23_inst_60285/ZN (INV_X2)                   0.27     15.36 r
+  copt_gre_mt_inst_78956/Z (BUF_X4)                0.12     15.48 r
+  _33847_/D (DFF_X1)                               0.13     15.62 r
+  data arrival time                                         15.62
+
+  clock pll_clk (rise edge)                       10.00     10.00
+  clock network delay (propagated)                 5.33     15.33
+  _33847_/CK (DFF_X1)                              0.00     15.33 r
+  library setup time                              -0.05     15.28
+  data required time                                        15.28
+  ------------------------------------------------------------------------
+  data required time                                        15.28
+  data arrival time                                        -15.62
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.33
+
+
+
+  Startpoint: ext_reset (input port clocked by ext_clk)
+  Endpoint: _34672_ (rising edge-triggered flip-flop clocked by pll_clk)
+  Mode: func1
+  Corner: func1
+  Scenario: func1
+  Path Group: **in2reg_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock ext_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 4.58      4.58
+  input external delay                             0.60      5.18 r
+  ext_reset (in)                                   0.00      5.18 r
+  ext_reset_buf/DI (PADINC)                        5.10     10.28 r ~
+  copt_gre_mt_inst_78958/Z (CLKBUF_X1)             0.71     10.99 r
+  copt_gre_mt_inst_78957/Z (BUF_X1)                0.03     11.02 r
+  copt_gre_mt_inst_76714/Z (CLKBUF_X1)             0.03     11.05 r
+  ZBUF_2_inst_71611/Z (BUF_X1)                     0.03     11.08 r
+  ZBUF_2_inst_71629/Z (CLKBUF_X3)                  0.07     11.15 r
+  _19844_/ZN (OR2_X2)                              0.18     11.33 r
+  HFSINV_49353_33199/ZN (INV_X2)                   0.11     11.44 f
+  ZBUF_439_inst_57363/Z (BUF_X8)                   0.11     11.55 f
+  HFSINV_8095_33183/ZN (INV_X4)                    0.27     11.82 r
+  ZBUF_10447_inst_43132/Z (CLKBUF_X3)              0.17     11.98 r
+  copt_gre_mt_inst_74924/Z (CLKBUF_X3)             0.13     12.11 r
+  ctmTdsLR_1_72621/ZN (OR2_X1)                     0.17     12.28 r
+  HFSINV_132_2300/ZN (INV_X1)                      0.04     12.32 f
+  _21090_/ZN (NAND3_X2)                            0.09     12.41 r
+  _21091_/ZN (NOR2_X1)                             0.09     12.50 f
+  ctmTdsLR_2_72886_roptpi_73616/ZN (OR2_X1)        0.10     12.61 f
+  ZBUF_3015_inst_44089/Z (CLKBUF_X3)               0.14     12.75 f
+  _21108_/ZN (NAND2_X1)                            0.09     12.84 r
+  _21109_/ZN (OAI21_X1)                            0.03     12.87 f
+  ZBUF_17_inst_60825/Z (CLKBUF_X1)                 0.05     12.92 f
+  ctmTdsLR_1_34496/ZN (AOI22_X1)                   0.06     12.98 r
+  ctmTdsLR_2_34497/ZN (NAND2_X1)                   0.06     13.04 f
+  _21116_/ZN (AND2_X2)                             0.07     13.11 f
+  _21117_/ZN (NAND2_X1)                            0.09     13.20 r
+  copt_h_inst_74192/Z (CLKBUF_X1)                  0.04     13.25 r
+  copt_h_inst_74191/Z (CLKBUF_X1)                  0.03     13.28 r
+  copt_h_inst_74190/Z (CLKBUF_X1)                  0.03     13.30 r
+  copt_h_inst_74189/Z (CLKBUF_X1)                  0.03     13.33 r
+  copt_h_inst_74188/Z (CLKBUF_X1)                  0.03     13.36 r
+  copt_h_inst_74187/Z (CLKBUF_X1)                  0.03     13.39 r
+  copt_h_inst_74186/Z (CLKBUF_X1)                  0.03     13.43 r
+  copt_h_inst_74185/Z (CLKBUF_X1)                  0.03     13.45 r
+  copt_h_inst_74184/Z (CLKBUF_X1)                  0.03     13.48 r
+  copt_h_inst_74183/Z (CLKBUF_X1)                  0.03     13.52 r
+  copt_h_inst_74182/Z (CLKBUF_X1)                  0.03     13.54 r
+  copt_h_inst_74181/Z (CLKBUF_X1)                  0.03     13.57 r
+  copt_h_inst_74180/Z (CLKBUF_X1)                  0.03     13.60 r
+  copt_h_inst_74179/Z (CLKBUF_X1)                  0.03     13.64 r
+  copt_h_inst_74178/Z (CLKBUF_X1)                  0.04     13.68 r
+  copt_h_inst_74176/Z (CLKBUF_X1)                  0.03     13.71 r
+  copt_h_inst_74175/Z (CLKBUF_X1)                  0.03     13.74 r
+  copt_h_inst_74174/Z (CLKBUF_X1)                  0.03     13.77 r
+  copt_h_inst_74173/Z (CLKBUF_X1)                  0.04     13.81 r
+  copt_gre_mt_inst_75077/Z (CLKBUF_X1)             0.15     13.96 r
+  _21118_/ZN (AOI21_X1)                            0.09     14.05 f
+  _21128_/ZN (NOR2_X2)                             0.09     14.15 r
+  ZBUF_20_inst_60316/Z (CLKBUF_X2)                 0.06     14.21 r
+  HFSINV_340_2944/ZN (INV_X1)                      0.03     14.24 f
+  _23259_/ZN (OR2_X1)                              0.08     14.31 f
+  ZBUF_1913_inst_59668/Z (BUF_X4)                  0.05     14.36 f
+  HFSINV_4554_32895/ZN (INV_X4)                    0.21     14.56 r
+  ZBUF_1482_inst_50664/Z (BUF_X4)                  0.14     14.71 r
+  _29854_/ZN (OAI21_X1)                            0.09     14.79 f
+  copt_gre_mt_inst_77050/Z (CLKBUF_X1)             0.10     14.89 f
+  ZBUF_12_inst_60393/Z (CLKBUF_X2)                 0.12     15.01 f
+  copt_gre_mt_inst_76516/Z (CLKBUF_X1)             0.18     15.19 f
+  copt_gre_mt_inst_76515/Z (CLKBUF_X1)             0.17     15.36 f
+  _34672_/D (DFF_X2)                               0.04     15.40 f
+  data arrival time                                         15.40
+
+  clock pll_clk (rise edge)                       10.00     10.00
+  clock network delay (propagated)                 5.19     15.19
+  _34672_/CK (DFF_X2)                              0.00     15.19 r
+  library setup time                              -0.06     15.13
+  data required time                                        15.13
+  ------------------------------------------------------------------------
+  data required time                                        15.13
+  data arrival time                                        -15.40
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.27
+
+
+
+  Startpoint: ext_reset (input port clocked by ext_clk)
+  Endpoint: _34602_ (rising edge-triggered flip-flop clocked by pll_clk)
+  Mode: func1
+  Corner: func1
+  Scenario: func1
+  Path Group: **in2reg_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock ext_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 4.58      4.58
+  input external delay                             0.60      5.18 r
+  ext_reset (in)                                   0.00      5.18 r
+  ext_reset_buf/DI (PADINC)                        5.10     10.28 r ~
+  copt_gre_mt_inst_78958/Z (CLKBUF_X1)             0.71     10.99 r
+  copt_gre_mt_inst_78957/Z (BUF_X1)                0.03     11.02 r
+  copt_gre_mt_inst_76714/Z (CLKBUF_X1)             0.03     11.05 r
+  ZBUF_2_inst_71611/Z (BUF_X1)                     0.03     11.08 r
+  ZBUF_2_inst_71629/Z (CLKBUF_X3)                  0.07     11.15 r
+  _19844_/ZN (OR2_X2)                              0.18     11.33 r
+  HFSINV_49353_33199/ZN (INV_X2)                   0.11     11.44 f
+  ZBUF_439_inst_57363/Z (BUF_X8)                   0.11     11.55 f
+  HFSINV_8095_33183/ZN (INV_X4)                    0.27     11.82 r
+  ZBUF_10447_inst_43132/Z (CLKBUF_X3)              0.17     11.98 r
+  copt_gre_mt_inst_74924/Z (CLKBUF_X3)             0.13     12.11 r
+  ctmTdsLR_1_72621/ZN (OR2_X1)                     0.17     12.28 r
+  HFSINV_132_2300/ZN (INV_X1)                      0.04     12.32 f
+  _21090_/ZN (NAND3_X2)                            0.09     12.41 r
+  _21091_/ZN (NOR2_X1)                             0.09     12.50 f
+  ctmTdsLR_2_72886_roptpi_73616/ZN (OR2_X1)        0.10     12.61 f
+  ZBUF_3015_inst_44089/Z (CLKBUF_X3)               0.14     12.75 f
+  _21109_/ZN (OAI21_X1)                            0.12     12.86 r
+  ZBUF_17_inst_60825/Z (CLKBUF_X1)                 0.06     12.92 r
+  ctmTdsLR_1_34496/ZN (AOI22_X1)                   0.03     12.95 f
+  ctmTdsLR_2_34497/ZN (NAND2_X1)                   0.07     13.02 r
+  _21116_/ZN (AND2_X2)                             0.08     13.10 r
+  _21117_/ZN (NAND2_X1)                            0.09     13.19 f
+  copt_h_inst_74192/Z (CLKBUF_X1)                  0.04     13.23 f
+  copt_h_inst_74191/Z (CLKBUF_X1)                  0.03     13.26 f
+  copt_h_inst_74190/Z (CLKBUF_X1)                  0.03     13.29 f
+  copt_h_inst_74189/Z (CLKBUF_X1)                  0.03     13.32 f
+  copt_h_inst_74188/Z (CLKBUF_X1)                  0.03     13.35 f
+  copt_h_inst_74187/Z (CLKBUF_X1)                  0.03     13.38 f
+  copt_h_inst_74186/Z (CLKBUF_X1)                  0.03     13.41 f
+  copt_h_inst_74185/Z (CLKBUF_X1)                  0.03     13.44 f
+  copt_h_inst_74184/Z (CLKBUF_X1)                  0.03     13.47 f
+  copt_h_inst_74183/Z (CLKBUF_X1)                  0.03     13.50 f
+  copt_h_inst_74182/Z (CLKBUF_X1)                  0.03     13.53 f
+  copt_h_inst_74181/Z (CLKBUF_X1)                  0.03     13.56 f
+  copt_h_inst_74180/Z (CLKBUF_X1)                  0.03     13.59 f
+  copt_h_inst_74179/Z (CLKBUF_X1)                  0.03     13.62 f
+  copt_h_inst_74178/Z (CLKBUF_X1)                  0.04     13.66 f
+  copt_h_inst_74176/Z (CLKBUF_X1)                  0.03     13.70 f
+  copt_h_inst_74175/Z (CLKBUF_X1)                  0.03     13.73 f
+  copt_h_inst_74174/Z (CLKBUF_X1)                  0.03     13.76 f
+  copt_h_inst_74173/Z (CLKBUF_X1)                  0.04     13.80 f
+  copt_gre_mt_inst_75077/Z (CLKBUF_X1)             0.16     13.95 f
+  _21118_/ZN (AOI21_X1)                            0.16     14.12 r
+  _21128_/ZN (NOR2_X2)                             0.04     14.16 f
+  ZBUF_20_inst_60316/Z (CLKBUF_X2)                 0.06     14.22 f
+  HFSINV_340_2944/ZN (INV_X1)                      0.05     14.26 r
+  _23259_/ZN (OR2_X1)                              0.07     14.33 r
+  ZBUF_2696_inst_59663/Z (CLKBUF_X3)               0.11     14.44 r
+  HFSINV_629_32896/ZN (INV_X32)                    0.05     14.50 f
+  ZBUF_16043_inst_50654/Z (BUF_X4)                 0.29     14.78 f
+  _30072_/ZN (NOR2_X1)                             0.04     14.82 r
+  _30073_/ZN (AOI21_X1)                            0.02     14.84 f
+  copt_h_inst_74303/Z (CLKBUF_X1)                  0.04     14.88 f
+  copt_h_inst_74304/Z (CLKBUF_X1)                  0.03     14.91 f
+  copt_h_inst_74305/Z (CLKBUF_X1)                  0.03     14.94 f
+  copt_h_inst_74307/Z (CLKBUF_X1)                  0.03     14.98 f
+  copt_h_inst_74320/Z (CLKBUF_X1)                  0.03     15.01 f
+  copt_h_inst_74319/Z (CLKBUF_X1)                  0.03     15.03 f
+  copt_h_inst_74308/Z (CLKBUF_X1)                  0.03     15.06 f
+  copt_h_inst_74310/Z (CLKBUF_X1)                  0.03     15.09 f
+  copt_h_inst_74311/Z (CLKBUF_X1)                  0.03     15.12 f
+  copt_h_inst_74312/Z (CLKBUF_X1)                  0.03     15.15 f
+  copt_h_inst_74313/Z (CLKBUF_X1)                  0.03     15.17 f
+  copt_h_inst_74314/Z (CLKBUF_X1)                  0.03     15.20 f
+  copt_h_inst_74315/Z (CLKBUF_X1)                  0.03     15.23 f
+  copt_h_inst_74316/Z (CLKBUF_X1)                  0.03     15.26 f
+  copt_h_inst_74317/Z (CLKBUF_X1)                  0.03     15.29 f
+  copt_h_inst_74318/Z (CLKBUF_X1)                  0.04     15.33 f
+  copt_h_inst_74309/Z (CLKBUF_X1)                  0.04     15.36 f
+  copt_h_inst_74306/Z (CLKBUF_X1)                  0.03     15.40 f
+  copt_h_inst_74321/Z (CLKBUF_X1)                  0.07     15.47 f
+  _34602_/D (DFF_X1)                               0.00     15.47 f
+  data arrival time                                         15.47
+
+  clock pll_clk (rise edge)                       10.00     10.00
+  clock network delay (propagated)                 5.27     15.27
+  _34602_/CK (DFF_X1)                              0.00     15.27 r
+  library setup time                              -0.04     15.23
+  data required time                                        15.23
+  ------------------------------------------------------------------------
+  data required time                                        15.23
+  data arrival time                                        -15.47
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.24
+
+
+
+  Startpoint: ext_reset (input port clocked by ext_clk)
+  Endpoint: _34649_ (rising edge-triggered flip-flop clocked by pll_clk)
+  Mode: func1
+  Corner: func1
+  Scenario: func1
+  Path Group: **in2reg_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock ext_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 4.58      4.58
+  input external delay                             0.60      5.18 r
+  ext_reset (in)                                   0.00      5.18 r
+  ext_reset_buf/DI (PADINC)                        5.10     10.28 r ~
+  copt_gre_mt_inst_78958/Z (CLKBUF_X1)             0.71     10.99 r
+  copt_gre_mt_inst_78957/Z (BUF_X1)                0.03     11.02 r
+  copt_gre_mt_inst_76714/Z (CLKBUF_X1)             0.03     11.05 r
+  ZBUF_2_inst_71611/Z (BUF_X1)                     0.03     11.08 r
+  ZBUF_2_inst_71629/Z (CLKBUF_X3)                  0.07     11.15 r
+  _19844_/ZN (OR2_X2)                              0.18     11.33 r
+  HFSINV_49353_33199/ZN (INV_X2)                   0.11     11.44 f
+  ZBUF_439_inst_57363/Z (BUF_X8)                   0.11     11.55 f
+  HFSINV_8095_33183/ZN (INV_X4)                    0.27     11.82 r
+  ZBUF_10447_inst_43132/Z (CLKBUF_X3)              0.17     11.98 r
+  copt_gre_mt_inst_74924/Z (CLKBUF_X3)             0.13     12.11 r
+  ctmTdsLR_1_72621/ZN (OR2_X1)                     0.17     12.28 r
+  HFSINV_132_2300/ZN (INV_X1)                      0.04     12.32 f
+  _21090_/ZN (NAND3_X2)                            0.09     12.41 r
+  _21091_/ZN (NOR2_X1)                             0.09     12.50 f
+  ctmTdsLR_2_72886_roptpi_73616/ZN (OR2_X1)        0.10     12.61 f
+  ZBUF_3015_inst_44089/Z (CLKBUF_X3)               0.14     12.75 f
+  _21109_/ZN (OAI21_X1)                            0.12     12.86 r
+  ZBUF_17_inst_60825/Z (CLKBUF_X1)                 0.06     12.92 r
+  ctmTdsLR_1_34496/ZN (AOI22_X1)                   0.03     12.95 f
+  ctmTdsLR_2_34497/ZN (NAND2_X1)                   0.07     13.02 r
+  _21116_/ZN (AND2_X2)                             0.08     13.10 r
+  _21117_/ZN (NAND2_X1)                            0.09     13.19 f
+  copt_h_inst_74192/Z (CLKBUF_X1)                  0.04     13.23 f
+  copt_h_inst_74191/Z (CLKBUF_X1)                  0.03     13.26 f
+  copt_h_inst_74190/Z (CLKBUF_X1)                  0.03     13.29 f
+  copt_h_inst_74189/Z (CLKBUF_X1)                  0.03     13.32 f
+  copt_h_inst_74188/Z (CLKBUF_X1)                  0.03     13.35 f
+  copt_h_inst_74187/Z (CLKBUF_X1)                  0.03     13.38 f
+  copt_h_inst_74186/Z (CLKBUF_X1)                  0.03     13.41 f
+  copt_h_inst_74185/Z (CLKBUF_X1)                  0.03     13.44 f
+  copt_h_inst_74184/Z (CLKBUF_X1)                  0.03     13.47 f
+  copt_h_inst_74183/Z (CLKBUF_X1)                  0.03     13.50 f
+  copt_h_inst_74182/Z (CLKBUF_X1)                  0.03     13.53 f
+  copt_h_inst_74181/Z (CLKBUF_X1)                  0.03     13.56 f
+  copt_h_inst_74180/Z (CLKBUF_X1)                  0.03     13.59 f
+  copt_h_inst_74179/Z (CLKBUF_X1)                  0.03     13.62 f
+  copt_h_inst_74178/Z (CLKBUF_X1)                  0.04     13.66 f
+  copt_h_inst_74176/Z (CLKBUF_X1)                  0.03     13.70 f
+  copt_h_inst_74175/Z (CLKBUF_X1)                  0.03     13.73 f
+  copt_h_inst_74174/Z (CLKBUF_X1)                  0.03     13.76 f
+  copt_h_inst_74173/Z (CLKBUF_X1)                  0.04     13.80 f
+  copt_gre_mt_inst_75077/Z (CLKBUF_X1)             0.16     13.95 f
+  _21118_/ZN (AOI21_X1)                            0.16     14.12 r
+  _21128_/ZN (NOR2_X2)                             0.04     14.16 f
+  ZBUF_20_inst_60316/Z (CLKBUF_X2)                 0.06     14.22 f
+  HFSINV_340_2944/ZN (INV_X1)                      0.05     14.26 r
+  _23259_/ZN (OR2_X1)                              0.07     14.33 r
+  ZBUF_1913_inst_59668/Z (BUF_X4)                  0.07     14.39 r
+  HFSINV_4554_32895/ZN (INV_X4)                    0.17     14.57 f
+  ZBUF_1482_inst_50664/Z (BUF_X4)                  0.14     14.71 f
+  _30026_/ZN (OAI21_X1)                            0.24     14.95 r
+  ZBUF_2_inst_53011/Z (CLKBUF_X2)                  0.09     15.04 r
+  copt_gre_mt_inst_76673/Z (CLKBUF_X1)             0.17     15.20 r
+  copt_gre_mt_inst_76672/Z (CLKBUF_X1)             0.21     15.42 r
+  _34649_/D (DFF_X1)                               0.02     15.44 r
+  data arrival time                                         15.44
+
+  clock pll_clk (rise edge)                       10.00     10.00
+  clock network delay (propagated)                 5.25     15.25
+  _34649_/CK (DFF_X1)                              0.00     15.25 r
+  library setup time                              -0.05     15.20
+  data required time                                        15.20
+  ------------------------------------------------------------------------
+  data required time                                        15.20
+  data arrival time                                        -15.44
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.24
+
+
+
+  Startpoint: ext_reset (input port clocked by ext_clk)
+  Endpoint: _34716_ (rising edge-triggered flip-flop clocked by pll_clk)
+  Mode: func1
+  Corner: func1
+  Scenario: func1
+  Path Group: **in2reg_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock ext_clk (rise edge)                        0.00      0.00
+  clock network delay (propagated)                 4.58      4.58
+  input external delay                             0.60      5.18 r
+  ext_reset (in)                                   0.00      5.18 r
+  ext_reset_buf/DI (PADINC)                        5.10     10.28 r ~
+  copt_gre_mt_inst_78958/Z (CLKBUF_X1)             0.71     10.99 r
+  copt_gre_mt_inst_78957/Z (BUF_X1)                0.03     11.02 r
+  copt_gre_mt_inst_76714/Z (CLKBUF_X1)             0.03     11.05 r
+  ZBUF_2_inst_71611/Z (BUF_X1)                     0.03     11.08 r
+  ZBUF_2_inst_71629/Z (CLKBUF_X3)                  0.07     11.15 r
+  _19844_/ZN (OR2_X2)                              0.18     11.33 r
+  HFSINV_49353_33199/ZN (INV_X2)                   0.11     11.44 f
+  ZBUF_439_inst_57363/Z (BUF_X8)                   0.11     11.55 f
+  HFSINV_8095_33183/ZN (INV_X4)                    0.27     11.82 r
+  ZBUF_10447_inst_43132/Z (CLKBUF_X3)              0.17     11.98 r
+  copt_gre_mt_inst_74924/Z (CLKBUF_X3)             0.13     12.11 r
+  ctmTdsLR_1_72621/ZN (OR2_X1)                     0.17     12.28 r
+  HFSINV_132_2300/ZN (INV_X1)                      0.04     12.32 f
+  _21090_/ZN (NAND3_X2)                            0.09     12.41 r
+  _21091_/ZN (NOR2_X1)                             0.09     12.50 f
+  ctmTdsLR_2_72886_roptpi_73616/ZN (OR2_X1)        0.10     12.61 f
+  ZBUF_3015_inst_44089/Z (CLKBUF_X3)               0.14     12.75 f
+  _21109_/ZN (OAI21_X1)                            0.12     12.86 r
+  ZBUF_17_inst_60825/Z (CLKBUF_X1)                 0.06     12.92 r
+  ctmTdsLR_1_34496/ZN (AOI22_X1)                   0.03     12.95 f
+  ctmTdsLR_2_34497/ZN (NAND2_X1)                   0.07     13.02 r
+  _21116_/ZN (AND2_X2)                             0.08     13.10 r
+  _21117_/ZN (NAND2_X1)                            0.09     13.19 f
+  copt_h_inst_74192/Z (CLKBUF_X1)                  0.04     13.23 f
+  copt_h_inst_74191/Z (CLKBUF_X1)                  0.03     13.26 f
+  copt_h_inst_74190/Z (CLKBUF_X1)                  0.03     13.29 f
+  copt_h_inst_74189/Z (CLKBUF_X1)                  0.03     13.32 f
+  copt_h_inst_74188/Z (CLKBUF_X1)                  0.03     13.35 f
+  copt_h_inst_74187/Z (CLKBUF_X1)                  0.03     13.38 f
+  copt_h_inst_74186/Z (CLKBUF_X1)                  0.03     13.41 f
+  copt_h_inst_74185/Z (CLKBUF_X1)                  0.03     13.44 f
+  copt_h_inst_74184/Z (CLKBUF_X1)                  0.03     13.47 f
+  copt_h_inst_74183/Z (CLKBUF_X1)                  0.03     13.50 f
+  copt_h_inst_74182/Z (CLKBUF_X1)                  0.03     13.53 f
+  copt_h_inst_74181/Z (CLKBUF_X1)                  0.03     13.56 f
+  copt_h_inst_74180/Z (CLKBUF_X1)                  0.03     13.59 f
+  copt_h_inst_74179/Z (CLKBUF_X1)                  0.03     13.62 f
+  copt_h_inst_74178/Z (CLKBUF_X1)                  0.04     13.66 f
+  copt_h_inst_74176/Z (CLKBUF_X1)                  0.03     13.70 f
+  copt_h_inst_74175/Z (CLKBUF_X1)                  0.03     13.73 f
+  copt_h_inst_74174/Z (CLKBUF_X1)                  0.03     13.76 f
+  copt_h_inst_74173/Z (CLKBUF_X1)                  0.04     13.80 f
+  copt_gre_mt_inst_75077/Z (CLKBUF_X1)             0.16     13.95 f
+  ZBUF_207_inst_59618/Z (CLKBUF_X1)                0.12     14.07 f
+  _21385_/ZN (INV_X4)                              0.06     14.14 r
+  _21389_/ZN (NAND3_X1)                            0.14     14.27 f
+  _21390_/ZN (OAI21_X1)                            0.05     14.32 r
+  _21391_/ZN (NAND2_X1)                            0.08     14.40 f
+  _30348_/ZN (NAND2_X1)                            0.07     14.47 r
+  _30440_/ZN (NAND2_X1)                            0.08     14.54 f
+  ZBUF_521_inst_47119/Z (BUF_X32)                  0.05     14.59 f
+  ZBUF_367_inst_57666/Z (BUF_X8)                   0.08     14.67 f
+  _30445_/Z (MUX2_X1)                              0.10     14.77 f
+  copt_gre_mt_inst_76390/Z (CLKBUF_X1)             0.17     14.94 f
+  copt_gre_mt_inst_76389/Z (CLKBUF_X1)             0.21     15.15 f
+  copt_gre_mt_inst_76388/Z (CLKBUF_X1)             0.23     15.39 f
+  _34716_/D (DFF_X1)                               0.03     15.42 f
+  data arrival time                                         15.42
+
+  clock pll_clk (rise edge)                       10.00     10.00
+  clock network delay (propagated)                 5.24     15.24
+  _34716_/CK (DFF_X1)                              0.00     15.24 r
+  library setup time                              -0.06     15.18
+  data required time                                        15.18
+  ------------------------------------------------------------------------
+  data required time                                        15.18
+  data arrival time                                        -15.42
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.24
+
+
+1

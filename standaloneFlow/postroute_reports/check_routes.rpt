@@ -1,0 +1,244 @@
+[icc2-lic Sun Dec 28 00:48:37 2025] Command 'check_routes' requires licenses
+[icc2-lic Sun Dec 28 00:48:37 2025] Attempting to check-out alternate set of keys directly with queueing
+[icc2-lic Sun Dec 28 00:48:37 2025] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sun Dec 28 00:48:37 2025] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sun Dec 28 00:48:37 2025] Sending check-out request for 'ICCompilerII-8' (1) with wait option
+[icc2-lic Sun Dec 28 00:48:37 2025] Check-out request for 'ICCompilerII-8' with wait option succeeded
+[icc2-lic Sun Dec 28 00:48:37 2025] Sending checkout check request for 'ICCompilerII-8' 
+[icc2-lic Sun Dec 28 00:48:37 2025] Checkout check request for 'ICCompilerII-8' returned 0 
+[icc2-lic Sun Dec 28 00:48:37 2025] Sending count request for 'ICCompilerII-8' 
+[icc2-lic Sun Dec 28 00:48:37 2025] Count request for 'ICCompilerII-8' returned 1 
+[icc2-lic Sun Dec 28 00:48:37 2025] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sun Dec 28 00:48:37 2025] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sun Dec 28 00:48:37 2025] Sending check-out request for 'ICCompilerII-NX' (1) with wait option
+[icc2-lic Sun Dec 28 00:48:37 2025] Check-out request for 'ICCompilerII-NX' with wait option succeeded
+[icc2-lic Sun Dec 28 00:48:37 2025] Sending checkout check request for 'ICCompilerII-NX' 
+[icc2-lic Sun Dec 28 00:48:37 2025] Checkout check request for 'ICCompilerII-NX' returned 0 
+[icc2-lic Sun Dec 28 00:48:37 2025] Sending count request for 'ICCompilerII-NX' 
+[icc2-lic Sun Dec 28 00:48:37 2025] Count request for 'ICCompilerII-NX' returned 1 
+[icc2-lic Sun Dec 28 00:48:37 2025] Check-out of alternate set of keys directly with queueing was successful
+Warning: Cell contains tie connections which are not connected to real PG. (ZRT-511)
+Cell Min-Routing-Layer = metal1
+Cell Max-Routing-Layer = metal10
+Turn off antenna since no rule is specified
+Information: Option route.detail.force_end_on_preferred_grid will be ignored since none of the layers have preferred grid. (ZRT-703)
+Warning: Port VDD of cell raven_wrapper
+        is unplaced.  This may impact routing result. (ZRT-740)
+Warning: Port VSS of cell raven_wrapper
+        is unplaced.  This may impact routing result. (ZRT-740)
+Warning: Ignore 18 top cell ports with no pins. (ZRT-027)
+Info: number of net_type_blockage: 0 
+Information: Via ladder engine would be activated for pattern must join connection in certain commands. Please refer to man-page for the command list. (ZRT-619)
+Warning: Port  DO at {{3587.600,4505.765} {3588.400,4507.565}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  DO at {{3587.600,4115.935} {3588.400,4117.735}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  DO at {{3587.600,3726.100} {3588.400,3727.900}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  DI at {{3587.600,3410.265} {3588.400,3412.065}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  DO at {{3587.600,2946.435} {3588.400,2948.235}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  DO at {{3587.600,2556.600} {3588.400,2558.400}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  DI at {{3587.600,2240.765} {3588.400,2242.565}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  DI at {{3587.600,1850.935} {3588.400,1852.735}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  DI at {{3587.600,1461.100} {3588.400,1462.900}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  DO at {{3587.600,997.265} {3588.400,999.065}} is out of boundary. Cannot be routed. (ZRT-720)
+Skipping 85 ectangle_only route guides because they don't cover the design boundary in the layer's  preferred direction.
+Via on layer (via1) needs more than one tracks
+Warning: Layer metal1 pitch 0.140 may be too small: wire/via-down 0.140, wire/via-up 0.170. (ZRT-026)
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 5.47 outside the layer range. (ZRT-707)
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 5.47 outside the layer range on clock nets. (ZRT-718)
+Information: When applicable layer based tapering will taper up to 0.00 in distance from the pin. (ZRT-706)
+
+
+Start checking for open nets ... 
+
+Total number of nets = 40493, of which 0 are not extracted
+Total number of open nets = 0, of which 0 are frozen
+
+Check 40493 nets, 0 have Errors
+
+[CHECK OPEN NETS] Elapsed real time: 0:00:00 
+[CHECK OPEN NETS] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[CHECK OPEN NETS] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[CHECK OPEN NETS] Total (MB): Used  582  Alloctr  623  Proc 15902 
+Printing options for 'route.common.*'
+
+Printing options for 'route.detail.*'
+detail.antenna                                          :	 true                
+
+Printing options for 'route.auto_via_ladder.*'
+
+
+Begin full DRC check ...
+
+Information: Using 8 threads for routing. (ZRT-444)
+Checked	1043/6045 Partitions, Violations =	0
+Checked	1044/6045 Partitions, Violations =	0
+Checked	1045/6045 Partitions, Violations =	0
+Checked	1046/6045 Partitions, Violations =	0
+Checked	1047/6045 Partitions, Violations =	0
+Checked	1205/6045 Partitions, Violations =	37
+Checked	1446/6045 Partitions, Violations =	108
+Checked	1687/6045 Partitions, Violations =	3531
+Checked	1928/6045 Partitions, Violations =	5018
+Checked	2169/6045 Partitions, Violations =	5147
+Checked	2410/6045 Partitions, Violations =	5208
+Checked	2651/6045 Partitions, Violations =	5332
+Checked	2892/6045 Partitions, Violations =	9250
+Checked	3133/6045 Partitions, Violations =	9381
+Checked	3374/6045 Partitions, Violations =	9433
+Checked	3615/6045 Partitions, Violations =	9439
+Checked	3856/6045 Partitions, Violations =	12390
+Checked	4097/6045 Partitions, Violations =	12426
+Checked	4338/6045 Partitions, Violations =	13728
+Checked	4579/6045 Partitions, Violations =	16305
+Checked	4820/6045 Partitions, Violations =	16488
+Checked	5061/6045 Partitions, Violations =	16684
+Checked	5302/6045 Partitions, Violations =	18859
+Checked	5543/6045 Partitions, Violations =	18995
+Checked	5784/6045 Partitions, Violations =	19083
+Checked	6025/6045 Partitions, Violations =	19140
+[DRC CHECK] Elapsed real time: 0:00:06 
+[DRC CHECK] Elapsed cpu  time: sys=0:00:00 usr=0:00:42 total=0:00:43
+[DRC CHECK] Stage (MB): Used    3  Alloctr    6  Proc    0 
+[DRC CHECK] Total (MB): Used  805  Alloctr  848  Proc 15902 
+Warning: No antenna rules defined, Skip antenna analysis. (ZRT-309)
+Information: Merged away 20031 aligned/redundant DRCs. (ZRT-305)
+
+DRC-SUMMARY:
+	@@@@@@@ TOTAL VIOLATIONS =	14161
+	Crossing top-cell boundary : 2
+	Diff net spacing : 5186
+	Diff net via-cut spacing : 243
+	Less than minimum width : 1
+	Same net spacing : 4
+	Same net via-cut spacing : 2
+	Short : 8723
+
+
+Total Wire Length =                    9065168 micron
+Total Number of Contacts =             428231
+Total Number of Wires =                450921
+Total Number of PtConns =              753
+Total Number of Routed Wires =       446087
+Total Routed Wire Length =           9064892 micron
+Total Number of Routed Contacts =       428231
+	Layer      metal1 :     193221 micron
+	Layer      metal2 :     683006 micron
+	Layer      metal3 :    1172479 micron
+	Layer      metal4 :    2028022 micron
+	Layer      metal5 :    2959854 micron
+	Layer      metal6 :    1519698 micron
+	Layer      metal7 :      98271 micron
+	Layer      metal8 :     389341 micron
+	Layer      metal9 :       8530 micron
+	Layer     metal10 :      12468 micron
+	Via        via9_0 :       1595
+	Via        via8_0 :       2647
+	Via        via7_0 :       7831
+	Via        via6_0 :      10371
+	Via        via5_0 :      29745
+	Via        via4_0 :      46842
+	Via        via3_2 :      64317
+	Via   via3_2(rot) :          7
+	Via        via2_8 :     111584
+	Via   via2_8(rot) :          6
+	Via        via2_5 :      22184
+	Via   via2_5(rot) :          1
+	Via        via1_4 :      17639
+	Via   via1_4(rot) :      98271
+	Via        via1_1 :          2
+	Via   via1_1(rot) :          3
+	Via        via1_3 :          1
+	Via   via1_3(rot) :        129
+	Via        via1_5 :        735
+	Via   via1_5(rot) :      14321
+
+ 
+Redundant via conversion report:
+--------------------------------
+
+  Total optimized via conversion rate =  0.00% (0 / 428231 vias)
+ 
+    Layer via1       =  0.00% (0      / 131101  vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (131101  vias)
+    Layer via2       =  0.00% (0      / 133775  vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (133775  vias)
+    Layer via3       =  0.00% (0      / 64324   vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (64324   vias)
+    Layer via4       =  0.00% (0      / 46842   vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (46842   vias)
+    Layer via5       =  0.00% (0      / 29745   vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (29745   vias)
+    Layer via6       =  0.00% (0      / 10371   vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (10371   vias)
+    Layer via7       =  0.00% (0      / 7831    vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (7831    vias)
+    Layer via8       =  0.00% (0      / 2647    vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (2647    vias)
+    Layer via9       =  0.00% (0      / 1595    vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (1595    vias)
+ 
+  Total double via conversion rate    =  0.00% (0 / 428231 vias)
+ 
+    Layer via1       =  0.00% (0      / 131101  vias)
+    Layer via2       =  0.00% (0      / 133775  vias)
+    Layer via3       =  0.00% (0      / 64324   vias)
+    Layer via4       =  0.00% (0      / 46842   vias)
+    Layer via5       =  0.00% (0      / 29745   vias)
+    Layer via6       =  0.00% (0      / 10371   vias)
+    Layer via7       =  0.00% (0      / 7831    vias)
+    Layer via8       =  0.00% (0      / 2647    vias)
+    Layer via9       =  0.00% (0      / 1595    vias)
+ 
+  The optimized via conversion rate based on total routed via count =  0.00% (0 / 428231 vias)
+ 
+    Layer via1       =  0.00% (0      / 131101  vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (131101  vias)
+    Layer via2       =  0.00% (0      / 133775  vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (133775  vias)
+    Layer via3       =  0.00% (0      / 64324   vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (64324   vias)
+    Layer via4       =  0.00% (0      / 46842   vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (46842   vias)
+    Layer via5       =  0.00% (0      / 29745   vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (29745   vias)
+    Layer via6       =  0.00% (0      / 10371   vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (10371   vias)
+    Layer via7       =  0.00% (0      / 7831    vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (7831    vias)
+    Layer via8       =  0.00% (0      / 2647    vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (2647    vias)
+    Layer via9       =  0.00% (0      / 1595    vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (1595    vias)
+ 
+
+
+Verify Summary:
+
+Total number of nets = 40493, of which 0 are not extracted
+Total number of open nets = 0, of which 0 are frozen
+Total number of excluded ports = 0 ports of 0 unplaced cells connected to 0 nets
+                                 0 ports without pins of 0 cells connected to 0 nets
+                                 0 ports of 0 cover cells connected to 0 non-pg nets
+Total number of DRCs = 14161
+Total number of antenna violations = no antenna rules defined
+Total number of tie to rail violations = not checked
+Total number of tie to rail directly violations = not checked
+
+

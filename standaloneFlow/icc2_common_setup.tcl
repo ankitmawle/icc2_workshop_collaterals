@@ -14,7 +14,7 @@ puts "RM-info : Running script [info script]\n"
 set DESIGN_NAME 		"raven_wrapper" ;# Required; name of the design to be worked on; also used as the block name when scripts save or copy a block
 set LIBRARY_SUFFIX		"Nangate" ;# Suffix for the design library name ; default is unspecified   
 set DESIGN_LIBRARY 		"${DESIGN_NAME}${LIBRARY_SUFFIX}" ;# Name of the design library; default is ${DESIGN_NAME}${LIBRARY_SUFFIX}
-set REFERENCE_LIBRARY 		[list /home/kunal/workshop/icc2_workshop_collaterals/nangate_stdcell.lef /home/kunal/workshop/icc2_workshop_collaterals/sram_32_1024_freepdk45.lef]	;# Required; a list of reference libraries for the design library.
+set REFERENCE_LIBRARY 		[list /home/jkushwaha/ankit/raven/icc2_workshop_collaterals/nangate_stdcell.lef /home/jkushwaha/ankit/raven/icc2_workshop_collaterals/sram_32_1024_freepdk45.lef]	;# Required; a list of reference libraries for the design library.
 					;#	for library configuration flow (LIBRARY_CONFIGURATION_FLOW set to true below): 
 					;#		- specify the list of physical source files to be used for library configuration during create_lib
 				       	;# 	for hierarchical designs using bottom-up flows: include subblock design libraries in the list;
@@ -23,8 +23,8 @@ set REFERENCE_LIBRARY 		[list /home/kunal/workshop/icc2_workshop_collaterals/nan
 					;#		  in order to transition between hierarchical DP and hierarchical PNR flows properly, 
 					;#		  absolute paths are a requirement.
 set COMPRESS_LIBS               "false" ;# Save libs as compressed NDM; only used in DP.
-#set VERILOG_NETLIST_FILES      "/home/kunal/workshop/icc2_workshop_collaterals/pnrScripts/spi_slave.synth.v"
-set VERILOG_NETLIST_FILES	"/home/kunal/workshop/icc2_workshop_collaterals/pnrScripts/raven_wrapper.synth.v"	;# Verilog netlist files;
+#set VERILOG_NETLIST_FILES      "/home/jkushwaha/ankit/raven/icc2_workshop_collaterals/pnrScripts/spi_slave.synth.v"
+set VERILOG_NETLIST_FILES	"/home/jkushwaha/ankit/raven/icc2_workshop_collaterals/raven_wrapper.synth.v"	;# Verilog netlist files;
 					;# 	for DP: required
 					;# 	for PNR: required if INIT_DESIGN_INPUT is ASCII in icc2_pnr_setup.tcl; not required for DC_ASCII or DP_RM_NDM
 set UPF_FILE 			""	;# A UPF file
@@ -51,7 +51,7 @@ set TCL_MCMM_SETUP_FILE		"./init_design.mcmm_example.auto_expanded.tcl"	;# Speci
 					;# 	for DP: required
 					;# 	for PNR: required if INIT_DESIGN_INPUT is ASCII in icc2_pnr_setup.tcl; not required for DC_ASCII or DP_RM_NDM
 
-set TECH_FILE 			"/home/kunal/workshop/icc2_workshop_collaterals/nangate.tf" 	;# A technology file; TECH_FILE and TECH_LIB are mutually exclusive ways to specify technology information; 
+set TECH_FILE 			"/home/jkushwaha/ankit/raven/icc2_workshop_collaterals/nangate.tf" 	;# A technology file; TECH_FILE and TECH_LIB are mutually exclusive ways to specify technology information; 
 					;# TECH_FILE is recommended, although TECH_LIB is also supported in ICC2 RM. 
 set TECH_LIB			""	;# Specify the reference library to be used as a dedicated technology library;
                         		;# as a best practice, please list it as the first library in the REFERENCE_LIBRARY list 
@@ -110,7 +110,7 @@ set LIBRARY_CONFIGURATION_FLOW	false	;# Set it to true enables library configura
 					;# source files for the library configuration flow. Also search_path (in icc2_pnr_setup.tcl) should include paths 
 					;# to these .db and physical source files.
 
-set LINK_LIBRARY		[list /home/kunal/workshop/icc2_workshop_collaterals/nangate_typical.db /home/kunal/workshop/icc2_workshop_collaterals/sram_32_1024_freepdk45_TT_1p0V_25C_lib.db]	;# Specify .db files;
+set LINK_LIBRARY		[list /home/jkushwaha/ankit/raven/icc2_workshop_collaterals/nangate_typical.db /home/jkushwaha/ankit/raven/icc2_workshop_collaterals/sram_32_1024_freepdk45_TT_1p0V_25C_lib.db]	;# Specify .db files;
 					;# 	for running VC-LP (vc_lp.tcl) and Formality (fm.tcl): required
 					;# 	for ICC-II without LIBRARY_CONFIGURATION_FLOW enabled: not required
 					;#	for ICC-II with LIBRARY_CONFIGURATION_FLOW enabled: required; 

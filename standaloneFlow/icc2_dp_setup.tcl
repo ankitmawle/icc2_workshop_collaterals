@@ -86,7 +86,7 @@ set TCL_USER_PRE_SHAPING_POST_SCRIPT  "" ;# An optional Tcl file to be sourced a
 ##########################################################################################
 # 				PLACE_IO
 ##########################################################################################
-set TCL_PAD_CONSTRAINTS_FILE          "/home/kunal/workshop/icc2_workshop_collaterals/pnrScripts/pad_placement_constraints.tcl" ;# file sourced to create everything needed by place_io to complete IO placement
+set TCL_PAD_CONSTRAINTS_FILE          "/home/jkushwaha/ankit/raven/icc2_workshop_collaterals/standaloneFlow/pad_placement_constraints.tcl" ;# file sourced to create everything needed by place_io to complete IO placement
                                          ;# including flip chip bumps, and io constraints
 set TCL_RDL_FILE                      "" ;# file sourced to create RDL routes
 set TCL_USER_PLACE_IO_PRE_SCRIPT      "" ;# An optional Tcl file to be sourced at the very beginning of the task
@@ -273,7 +273,7 @@ lappend search_path .
 ##########################################################################################
 set_message_info -id PVT-012 -limit 1
 set_message_info -id PVT-013 -limit 1
-set search_path "/home/kunal/workshop/icc2_workshop_collaterals/"
+set search_path "/home/jkushwaha/ankit/raven/icc2_workshop_collaterals/"
 set_app_var link_library "nangate_typical.db sram_32_1024_freepdk45_TT_1p0V_25C_lib.db"
 
 puts "RM-info : Completed script [info script]\n"

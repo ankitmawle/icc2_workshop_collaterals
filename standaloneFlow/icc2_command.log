@@ -1,0 +1,30 @@
+#@ # 
+#@ # Running icc2_shell Version U-2022.12-SP3 for linux64 -- Apr 18, 2023
+#@ # Date:   Sun Dec 28 01:07:19 2025
+#@ # Run by: jkushwaha@nanodc.iitgn.ac.in
+#@ 
+
+get_blocks -all
+get_blocks
+get_blocks -help
+get_blocks post_route
+open_block post_route
+ls
+check_pg_connectivity
+open_block post_route
+list_blocks
+cd write_data_dir/
+ls
+cd r
+cd raven_wrapper/
+ls
+list_blocks
+open_block raven_wrapper:post_route
+open_block post_route
+open_block Nangate: post_route
+open_block Nangate:post_route
+cd ..
+ls
+cd..
+cd ..
+ls
